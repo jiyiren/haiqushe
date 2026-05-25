@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ImageLightbox from "../../components/ImageLightbox.astro";
+import SiteLogo from "../../components/SiteLogo.astro";
+import { allSites, getCategoriesForSite } from "../../lib/content";
+
+export function getStaticPaths() {
+  return allSites.map((site) => ({
+    params: { slug: site.slug },
+    props: { site },
+  }));
+}
+
+const { site } = Astro.props;
+const categories = getCategoriesForSite(site);
+---
+
+<BaseLayout title={site.name} description={site.summary}>
+  <section class="detail-hero">
+    <SiteLogo name={site.name} logo={site.logo} size={88} loading="eager" />
+    <div class="detail-hero__content">
+      <h1>{site.name}</h1>
+      <p class="detail-hero__summary">{site.summary}</p>
+      {categories.length > 0 && (
+        <div class="detail-category-row" aria-label="网站分类">
+          {categories.map((category) => (
+            <a class="detail-category-pill" href={`/categories/${category.slug}/`}>
+              {category.name}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+    <a class="button button--primary" href={site.url} target="_blank" rel="noreferrer">访问网站</a>
+  </section>
+
+  <section class="section detail-layout">
+    <article class="content-panel">
+      <div class="content-panel__head">
+        <p class="eyebrow">Why It Matters</p>
+        <h2>推荐理由</h2>
+      </div>
+      <p>{site.description}</p>
+      {site.tags.length > 0 && (
+        <div class="detail-tag-row" aria-label="网站标签">
+          {site.tags.map((tag) => (
+            <a href={`/tags/${encodeURIComponent(tag)}/`}>{tag}</a>
+          ))}
+        </div>
+      )}
+    </article>
+    <aside class="score-panel">
+      <strong>{site.score}</strong>
+      <span>综合评分</span>
+      <div class="metric"><span>热度</span><meter min="0" max="100" value={site.metrics.popularity}></meter></div>
+      <div class="metric"><span>易用</span><meter min="0" max="100" value={site.metrics.usability}></meter></div>
+      <div class="metric"><span>新鲜度</span><meter min="0" max="100" value={site.metrics.freshness}></meter></div>
+    </aside>
+  </section>
+
+  {site.screenshots.length > 0 && (
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Screenshots</p>
+          <h2>网站截图</h2>
+        </div>
+      </div>
+      <div class="screenshot-grid">
+        {site.screenshots.map((screenshot, index) => (
+          <button
+            type="button"
+            data-lightbox-trigger
+            data-lightbox-group={`${site.slug}-screenshots`}
+            data-lightbox-src={screenshot}
+            data-lightbox-alt={`${site.name} 截图 ${index + 1}`}
+          >
+            <img src={screenshot} alt={`${site.name} 截图 ${index + 1}`} loading="lazy" />
+          </button>
+        ))}
+      </div>
+    </section>
+    <ImageLightbox />
+  )}
+</BaseLayout>

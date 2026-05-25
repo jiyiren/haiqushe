@@ -1,0 +1,46 @@
+---
+import CollectionSearch from "../../components/CollectionSearch.astro";
+import SiteCard from "../../components/SiteCard.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { allCategories, getCategoriesForSite, getSitesByCategory } from "../../lib/content";
+
+export function getStaticPaths() {
+  return allCategories.map((category) => ({
+    params: { slug: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const sites = getSitesByCategory(category.slug);
+const siteOptions = sites.map((site) => {
+  const categories = getCategoriesForSite(site);
+  return {
+    value: site.slug,
+    label: site.name,
+    href: `/sites/${site.slug}/`,
+    keywords: [site.summary, ...categories.map((item) => item.name), ...site.tags].join(" "),
+  };
+});
+---
+
+<BaseLayout title={category.name} description={category.description}>
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Category</p>
+      <h1>{category.name}</h1>
+      <p>{category.description}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <CollectionSearch
+      target="category-sites"
+      placeholder={`输入关键词筛选 ${category.name} 中的网站`}
+      options={siteOptions}
+    />
+    <div class="card-grid" data-search-scope="category-sites">
+      {sites.map((site) => <SiteCard site={site} />)}
+    </div>
+  </section>
+</BaseLayout>

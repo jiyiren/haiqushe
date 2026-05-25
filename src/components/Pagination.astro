@@ -1,0 +1,22 @@
+---
+interface Props {
+  basePath: string;
+  currentPage: number;
+  totalPages: number;
+  searchScope?: string;
+}
+
+const { basePath, currentPage, totalPages, searchScope } = Astro.props;
+const normalizedBasePath = basePath.endsWith("/") ? basePath.slice(0, -1) : basePath;
+
+const getPageHref = (page: number) =>
+  page === 1 ? normalizedBasePath || "/" : `${normalizedBasePath}/page/${page}`;
+---
+
+{totalPages > 1 && (
+  <nav class="pagination" aria-label="分页" data-pagination-for={searchScope}>
+    {currentPage > 1 ? <a href={getPageHref(currentPage - 1)}>上一页</a> : <span>上一页</span>}
+    <strong>{currentPage} / {totalPages}</strong>
+    {currentPage < totalPages ? <a href={getPageHref(currentPage + 1)}>下一页</a> : <span>下一页</span>}
+  </nav>
+)}

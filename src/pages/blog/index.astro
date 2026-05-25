@@ -1,0 +1,39 @@
+---
+import { getCollection } from "astro:content";
+import Pagination from "../../components/Pagination.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const posts = (await getCollection("blog"))
+  .filter((post) => !post.data.draft)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const pageSize = 10;
+const currentPage = 1;
+const totalPages = Math.ceil(posts.length / pageSize);
+const pagePosts = posts.slice(0, pageSize);
+---
+
+<BaseLayout title="博客">
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Blog</p>
+      <h1>博客</h1>
+      <p>分享网站发现、AIGC 工具评测、资源整理和效率方法，用更完整的文章帮你判断哪些工具真正值得收藏。</p>
+    </div>
+  </section>
+
+  <section class="section post-list">
+    {pagePosts.map((post) => (
+      <article class="post-card">
+        <p class="eyebrow">{post.data.category}</p>
+        <h2><a href={`/blog/${post.slug}`}>{post.data.title}</a></h2>
+        <p>{post.data.description}</p>
+        <div class="post-meta">
+          <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toLocaleDateString("zh-CN")}</time>
+          <span>{post.data.tags.join(" / ")}</span>
+        </div>
+      </article>
+    ))}
+    <Pagination basePath="/blog" currentPage={currentPage} totalPages={totalPages} />
+  </section>
+</BaseLayout>

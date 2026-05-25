@@ -1,0 +1,249 @@
+[
+  {
+    "id": 10,
+    "slug": "interesting-websites",
+    "title": "有趣网站榜单",
+    "description": "本榜单精选互联网上最有创意、最奇特的网站，涵盖娱乐、学习、探索等不同领域。排序依据趣味性、创意性和用户体验。",
+    "order": 0,
+    "featured": false,
+    "criteria": [
+      "趣味性",
+      "创意性",
+      "用户体验",
+      "内容质量"
+    ],
+    "items": [
+      {
+        "site": "neal-fun",
+        "rank": 1
+      },
+      {
+        "site": "earth-clock",
+        "rank": 2
+      },
+      {
+        "site": "coding-kitty",
+        "rank": 3
+      },
+      {
+        "site": "rooms-xyz",
+        "rank": 4
+      },
+      {
+        "site": "mechkeys",
+        "rank": 5
+      },
+      {
+        "site": "retire",
+        "rank": 6
+      },
+      {
+        "site": "submarine-cable-map",
+        "rank": 7
+      },
+      {
+        "site": "laohuabao",
+        "rank": 8
+      },
+      {
+        "site": "legacysurvey",
+        "rank": 9
+      },
+      {
+        "site": "facesofopensource",
+        "rank": 10
+      },
+      {
+        "site": "nipponcolors",
+        "rank": 11
+      },
+      {
+        "site": "ipanda",
+        "rank": 12
+      },
+      {
+        "site": "blacktealab",
+        "rank": 13
+      },
+      {
+        "site": "intel-virtual-museum",
+        "rank": 14
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "top-prototyping-tools",
+    "title": "原型设计工具排行榜",
+    "description": "本榜单基于工具的功能完整性、易用性、协作能力及市场口碑，评选出最适合产品经理和设计师的原型设计工具。",
+    "order": 1,
+    "featured": true,
+    "criteria": [
+      "功能完整性",
+      "易用性",
+      "协作能力",
+      "市场口碑"
+    ],
+    "items": [
+      {
+        "site": "figma",
+        "rank": 1
+      },
+      {
+        "site": "axure",
+        "rank": 2
+      },
+      {
+        "site": "modao",
+        "rank": 3
+      },
+      {
+        "site": "pixso",
+        "rank": 4
+      },
+      {
+        "site": "framer",
+        "rank": 5
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "top-ai-chat-tools",
+    "title": "AI 对话工具排行榜",
+    "description": "基于功能完整性、易用性、协作能力和市场口碑，评选出最优秀的 AI 对话工具，适合个人及团队提升沟通与工作效率。",
+    "order": 2,
+    "featured": true,
+    "criteria": [
+      "功能完整性",
+      "易用性",
+      "协作能力",
+      "市场口碑"
+    ],
+    "items": [
+      {
+        "site": "chatgpt",
+        "rank": 1
+      },
+      {
+        "site": "gemini",
+        "rank": 2
+      },
+      {
+        "site": "claude",
+        "rank": 3
+      },
+      {
+        "site": "deepseek",
+        "rank": 4
+      },
+      {
+        "site": "grok",
+        "rank": 5
+      },
+      {
+        "site": "qianwen",
+        "rank": 6
+      },
+      {
+        "site": "kimi",
+        "rank": 7
+      },
+      {
+        "site": "zhipuqingyan",
+        "rank": 8
+      },
+      {
+        "site": "tiangong",
+        "rank": 9
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "top-blogging-frameworks",
+    "title": "建站博客框架榜单",
+    "description": "基于功能完整性、易用性、协作能力、市场口碑评选出最适合个人或团队搭建博客的框架，帮助快速选择技术栈。",
+    "order": 3,
+    "featured": true,
+    "criteria": [
+      "功能完整性",
+      "易用性",
+      "协作能力",
+      "市场口碑"
+    ],
+    "items": [
+      {
+        "site": "wordpress",
+        "rank": 1
+      },
+      {
+        "site": "hexo",
+        "rank": 2
+      },
+      {
+        "site": "astro",
+        "rank": 3
+      },
+      {
+        "site": "hugo",
+        "rank": 4
+      },
+      {
+        "site": "vuepress",
+        "rank": 5
+      },
+      {
+        "site": "halo",
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "resource-websites",
+    "title": "资源网站合集",
+    "description": "精选全网高质量资源网站，涵盖学习、设计、开发等领域，助你高效获取所需资源。排序依据实用性、丰富度和用户体验。",
+    "order": 4,
+    "featured": true,
+    "criteria": [
+      "实用性",
+      "内容丰富度",
+      "用户体验"
+    ],
+    "items": [
+      {
+        "site": "appstorrent",
+        "rank": 1
+      },
+      {
+        "site": "famicn",
+        "rank": 2
+      },
+      {
+        "site": "laohuabao",
+        "rank": 3
+      },
+      {
+        "site": "littlebigworld",
+        "rank": 4
+      },
+      {
+        "site": "submarine-cable-map",
+        "rank": 5
+      },
+      {
+        "site": "facesofopensource",
+        "rank": 6
+      },
+      {
+        "site": "mechkeys",
+        "rank": 7
+      },
+      {
+        "site": "urongda",
+        "rank": 8
+      }
+    ]
+  }
+]

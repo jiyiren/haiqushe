@@ -1,0 +1,185 @@
+---
+import { getCollection } from "astro:content";
+import CategoryCard from "../components/CategoryCard.astro";
+import ImageLightbox from "../components/ImageLightbox.astro";
+import SiteCard from "../components/SiteCard.astro";
+import SiteLogo from "../components/SiteLogo.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { allCategories, allRankings, allSites, getAllTags, getFeaturedRankingsWithSites, getFeaturedSites, getHomeCategories } from "../lib/content";
+
+const featuredSites = getFeaturedSites();
+const latestSites = allSites.slice(0, 8);
+const homeCategories = getHomeCategories();
+const featuredRankings = getFeaturedRankingsWithSites();
+const homeTags = getAllTags().slice(0, 24);
+const categoryCounts = new Map(
+  allCategories.map((category) => [
+    category.slug,
+    allSites.filter((site) => site.category.includes(category.slug)).length,
+  ]),
+);
+const latestPosts = (await getCollection("blog"))
+  .filter((post) => !post.data.draft)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+const splitRowCount = Math.max(homeCategories.length, Math.ceil(latestSites.length / 2));
+---
+
+<BaseLayout title="发现海量有趣网站、AIGC 工具、好玩资源">
+  <section class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">海量有趣网站 · AIGC 工具 · 好玩资源</p>
+      <h1>发现值得收藏的有趣实用网站</h1>
+      <p class="hero__lead">发现海量有趣网站、AIGC 工具、好玩资源，按分类、榜单和文章持续整理，让每一次打开都有新收获。</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="/sites">浏览网站库</a>
+        <a class="button" href="/rankings">查看榜单</a>
+      </div>
+    </div>
+    <div class="hero__panel" aria-label="站点数据概览">
+      <a href="/sites">
+        <span>{allSites.length}</span>
+        <p>收录网站</p>
+      </a>
+      <a href="/categories">
+        <span>{allCategories.length}</span>
+        <p>内容分类</p>
+      </a>
+      <a href="/rankings">
+        <span>{allRankings.length}</span>
+        <p>主题榜单</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>精选推荐<span class="section-heading__en">Featured</span></h2>
+      </div>
+      <a href="/sites">全部网站</a>
+    </div>
+    <div class="card-grid">
+      {featuredSites.map((site) => <SiteCard site={site} showScreenshots />)}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>精选榜单<span class="section-heading__en">Rankings</span></h2>
+      </div>
+      <a href="/rankings">全部榜单</a>
+    </div>
+    <div class="home-ranking-grid">
+      {featuredRankings.map((ranking) => (
+        <article class="home-ranking-card">
+          <a class="home-ranking-card__head" href={`/rankings/${ranking.slug}`}>
+            <div>
+              <h3>{ranking.title}</h3>
+              <small>{ranking.items.length} 个网站</small>
+            </div>
+            <p>{ranking.description}</p>
+          </a>
+          <div class="home-ranking-list">
+            {ranking.items.slice(0, 3).map((item) => item.siteInfo && (
+              <a href={`/sites/${item.siteInfo.slug}`}>
+                <span>#{item.rank}</span>
+                <SiteLogo name={item.siteInfo.name} logo={item.siteInfo.logo} size={32} />
+                <strong>{item.siteInfo.name}</strong>
+                <small>{item.siteInfo.score}</small>
+              </a>
+            ))}
+          </div>
+          <div class="tag-row">
+            {ranking.criteria.map((item) => <span>{item}</span>)}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section section--split">
+    <div class="section--split__header">
+      <div class="section-heading">
+        <div>
+          <h2>按分类发现<span class="section-heading__en">Categories</span></h2>
+        </div>
+        <a href="/categories">全部分类</a>
+      </div>
+      <div class="section-heading">
+        <div>
+          <h2>最新收录<span class="section-heading__en">Latest</span></h2>
+        </div>
+        <a href="/sites">全部网站</a>
+      </div>
+    </div>
+    <div class="section--split__rows">
+      {Array.from({ length: splitRowCount }, (_, rowIndex) => {
+        const category = homeCategories[rowIndex];
+        const rowSites = latestSites.slice(rowIndex * 2, rowIndex * 2 + 2);
+        return (
+          <div class="split-row">
+            <div class="split-row__category">
+              {category && (
+                <CategoryCard category={category} count={categoryCounts.get(category.slug) ?? 0} />
+              )}
+            </div>
+            <div class="split-row__latest compact-list">
+              {rowSites.map((site) => (
+                <a href={`/sites/${site.slug}`}>
+                  <SiteLogo name={site.name} logo={site.logo} size={52} />
+                  <div>
+                    <strong>{site.name}</strong>
+                    <span>{site.summary}</span>
+                  </div>
+                  <span class="score-badge">{site.score}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>标签云<span class="section-heading__en">Tags</span></h2>
+      </div>
+      <a href="/tags">全部标签</a>
+    </div>
+    <div class="tag-cloud">
+      {homeTags.map((tag) => (
+        <a href={`/tags/${encodeURIComponent(tag.name)}`}>
+          <span>{tag.name}</span>
+          <small>{tag.count}</small>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <h2>博客文章<span class="section-heading__en">Blog</span></h2>
+      </div>
+      <a href="/blog">全部文章</a>
+    </div>
+    <div class="home-post-grid">
+      {latestPosts.map((post) => (
+        <article class="post-card">
+          <p class="eyebrow">{post.data.category}</p>
+          <h2><a href={`/blog/${post.slug}`}>{post.data.title}</a></h2>
+          <p>{post.data.description}</p>
+          <div class="post-meta">
+            <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toLocaleDateString("zh-CN")}</time>
+            <span>{post.data.tags.join(" / ")}</span>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <ImageLightbox />
+</BaseLayout>

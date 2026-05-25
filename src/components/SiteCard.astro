@@ -1,0 +1,61 @@
+---
+import { getCategoriesForSite } from "../lib/content";
+import { getCategoryTheme } from "../lib/categoryTheme";
+import SiteLogo from "./SiteLogo.astro";
+import type { Site } from "../types";
+
+interface Props {
+  site: Site;
+  showScreenshots?: boolean;
+}
+
+const { site, showScreenshots = false } = Astro.props;
+const categories = getCategoriesForSite(site);
+const theme = getCategoryTheme(categories[0]?.slug ?? "");
+const previewScreenshots = showScreenshots ? site.screenshots.slice(0, 2) : [];
+const searchText = [
+  site.name,
+  site.summary,
+  site.description,
+  ...categories.map((category) => category.name),
+  ...site.tags,
+]
+  .filter(Boolean)
+  .join(" ");
+---
+
+<article
+  class="site-card"
+  style={`--category-hue: ${theme.hue}`}
+  data-search-item
+  data-search-value={site.slug}
+  data-search-text={searchText}
+>
+  <span class="site-card__score score-badge">{site.score}</span>
+  <div class="site-card__top">
+    <SiteLogo name={site.name} logo={site.logo} size={44} />
+    <div>
+      <h3><a href={`/sites/${site.slug}/`}>{site.name}</a></h3>
+      <p class="site-card__categories">{categories.map((category) => category.name).join("、")}</p>
+    </div>
+  </div>
+  <p class="site-card__summary">{site.summary}</p>
+  {previewScreenshots.length > 0 && (
+    <div class="site-card__screenshots" aria-label={`${site.name} 截图预览`}>
+      {previewScreenshots.map((screenshot, index) => (
+        <button
+          type="button"
+          data-lightbox-trigger
+          data-lightbox-group={`home-${site.slug}-screenshots`}
+          data-lightbox-src={screenshot}
+          data-lightbox-alt={`${site.name} 截图 ${index + 1}`}
+        >
+          <img src={screenshot} alt={`${site.name} 截图 ${index + 1}`} loading="lazy" />
+        </button>
+      ))}
+    </div>
+  )}
+  <div class="tag-row">
+    {site.tags.map((tag) => <a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a>)}
+  </div>
+</article>

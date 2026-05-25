@@ -1,0 +1,48 @@
+---
+import Pagination from "../../components/Pagination.astro";
+import CollectionSearch from "../../components/CollectionSearch.astro";
+import SiteCard from "../../components/SiteCard.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { allCategories, allSites, getCategoriesForSite } from "../../lib/content";
+
+const pageSize = 12;
+const currentPage = 1;
+const totalPages = Math.ceil(allSites.length / pageSize);
+const pageSites = allSites.slice(0, pageSize);
+const siteOptions = allSites.map((site) => {
+  const categories = getCategoriesForSite(site);
+  return {
+    value: site.slug,
+    label: site.name,
+    href: `/sites/${site.slug}/`,
+    keywords: [site.summary, ...categories.map((category) => category.name), ...site.tags].join(" "),
+  };
+});
+---
+
+<BaseLayout title="网站库" description="按分类浏览海趣社收录的网站、工具和资源。">
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Sites</p>
+      <h1>网站库</h1>
+      <p>精选值得收藏的有趣实用网站、AIGC 工具和好玩资源，按分类与标签持续整理，帮助你更快找到可靠入口。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <CollectionSearch
+      target="sites"
+      placeholder="输入网站名称、分类或标签"
+      options={siteOptions}
+      mode="navigate"
+    />
+    <div class="filter-row">
+      <a class="pill pill--active" href="/sites">全部</a>
+      {allCategories.map((category) => <a class="pill" href={`/categories/${category.slug}`}>{category.name}</a>)}
+    </div>
+    <div class="card-grid" data-search-scope="sites">
+      {pageSites.map((site) => <SiteCard site={site} />)}
+    </div>
+    <Pagination basePath="/sites" currentPage={currentPage} totalPages={totalPages} searchScope="sites" />
+  </section>
+</BaseLayout>

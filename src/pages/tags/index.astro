@@ -1,0 +1,39 @@
+---
+import CollectionSearch from "../../components/CollectionSearch.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getAllTags } from "../../lib/content";
+
+const tags = getAllTags();
+const tagOptions = tags.map((tag) => ({
+  value: tag.name,
+  label: tag.name,
+  href: `/tags/${encodeURIComponent(tag.name)}/`,
+}));
+---
+
+<BaseLayout title="标签">
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Tags</p>
+      <h1>标签</h1>
+      <p>用更细的关键词发现 AIGC 工具、设计灵感、开发资源和好玩网站。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <CollectionSearch target="tags" placeholder="输入标签名称" options={tagOptions} mode="navigate" />
+    <div class="tag-cloud" data-search-scope="tags">
+      {tags.map((tag) => (
+        <a
+          href={`/tags/${encodeURIComponent(tag.name)}`}
+          data-search-item
+          data-search-value={tag.name}
+          data-search-text={tag.name}
+        >
+          <span>{tag.name}</span>
+          <small>{tag.count}</small>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

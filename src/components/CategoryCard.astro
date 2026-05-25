@@ -1,0 +1,34 @@
+---
+import { getCategoryTheme } from "../lib/categoryTheme";
+import type { Category } from "../types";
+
+interface Props {
+  category: Category;
+  count: number;
+  searchable?: boolean;
+}
+
+const { category, count, searchable = false } = Astro.props;
+const theme = getCategoryTheme(category.slug);
+const searchText = `${category.name} ${category.description}`;
+---
+
+<a
+  class="category-card"
+  href={`/categories/${category.slug}`}
+  style={`--category-hue: ${theme.hue}`}
+  {...(searchable
+    ? {
+        "data-search-item": true,
+        "data-search-value": category.slug,
+        "data-search-text": searchText,
+      }
+    : {})}
+>
+  <span class="category-card__count">{count} 个网站</span>
+  <span class="category-card__icon" aria-hidden="true">{theme.icon}</span>
+  <div class="category-card__content">
+    <strong>{category.name}</strong>
+    <p>{category.description}</p>
+  </div>
+</a>

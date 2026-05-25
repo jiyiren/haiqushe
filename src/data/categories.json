@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1,
+    "slug": "ai-tools",
+    "name": "AI 工具",
+    "description": "适合写作、设计、开发、效率提升的 AI 产品。",
+    "showOnHome": false
+  },
+  {
+    "id": 2,
+    "slug": "design",
+    "name": "设计工具",
+    "description": "界面、品牌、图片、字体、配色和创意资源。",
+    "showOnHome": false
+  },
+  {
+    "id": 3,
+    "slug": "developer",
+    "name": "开发者工具",
+    "description": "面向程序员和独立开发者的服务、框架与平台。",
+    "showOnHome": false
+  },
+  {
+    "id": 4,
+    "slug": "growth",
+    "name": "增长运营",
+    "description": "内容营销、SEO、数据分析、自动化和获客工具。",
+    "showOnHome": false
+  },
+  {
+    "id": 5,
+    "slug": "ai-chat",
+    "name": "AI 对话",
+    "description": "收录各类AI对话工具，包括智能聊天机器人、虚拟助手等，适合需要与AI进行自然语言交互的用户。",
+    "showOnHome": true
+  },
+  {
+    "id": 6,
+    "slug": "ai-search",
+    "name": "AI搜索引擎",
+    "description": "收录各类基于人工智能技术的搜索引擎，提供智能、精准的信息检索服务，适合需要高效获取信息的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 7,
+    "slug": "prototyping",
+    "name": "原型设计",
+    "description": "收录用于产品原型设计的工具和资源，适合产品经理、设计师和开发者快速创建交互原型。",
+    "showOnHome": false
+  },
+  {
+    "id": 8,
+    "slug": "blog-frameworks",
+    "name": "博客框架",
+    "description": "收录各类博客搭建框架与平台，适合个人博主、技术写作者快速建站。",
+    "showOnHome": false
+  },
+  {
+    "id": 9,
+    "slug": "fun-websites",
+    "name": "有趣网站",
+    "description": "汇集各种新奇、有趣、好玩的网站，适合休闲娱乐和探索创意内容。",
+    "showOnHome": true
+  },
+  {
+    "id": 10,
+    "slug": "decompression-websites",
+    "name": "解压网站",
+    "description": "收录各类减压、放松、治愈的网站，适合压力大时浏览，帮助舒缓情绪。",
+    "showOnHome": false
+  },
+  {
+    "id": 11,
+    "slug": "games",
+    "name": "游戏娱乐",
+    "description": "收录各类在线游戏、游戏平台及游戏相关资源，适合游戏玩家和开发者探索。",
+    "showOnHome": false
+  },
+  {
+    "id": 12,
+    "slug": "creative-tools",
+    "name": "创意设计",
+    "description": "汇集各类创意设计、灵感激发与内容创作工具，适合设计师、艺术家及内容创作者使用。",
+    "showOnHome": false
+  },
+  {
+    "id": 13,
+    "slug": "healing-websites",
+    "name": "温馨治愈",
+    "description": "收录温暖治愈、放松心情的网站，适合需要舒缓压力、寻找心灵慰藉的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 14,
+    "slug": "productivity-tools",
+    "name": "效率工具",
+    "description": "收录各类提升工作与学习效率的在线工具，包括任务管理、笔记、时间追踪、自动化等，适合追求高效产出的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 15,
+    "slug": "translation-tools",
+    "name": "翻译工具",
+    "description": "汇集各类在线翻译服务，支持多语言互译、文档翻译等功能，适合需要跨语言交流或学习外语的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 16,
+    "slug": "wallpapers",
+    "name": "壁纸网站",
+    "description": "收录高质量壁纸下载网站，提供各类分辨率与主题的壁纸资源，适合需要美化桌面或移动设备屏幕的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 17,
+    "slug": "photography",
+    "name": "摄影图库",
+    "description": "提供高质量摄影图片资源的网站，涵盖自然、城市、人物等多种主题，适合设计师、博主及内容创作者寻找免费或付费图片素材。",
+    "showOnHome": false
+  },
+  {
+    "id": 18,
+    "slug": "visual-inspiration",
+    "name": "视觉灵感",
+    "description": "收录各类视觉设计灵感网站、创意素材库和设计作品集，适合设计师、插画师和创意工作者寻找灵感与参考。",
+    "showOnHome": false
+  },
+  {
+    "id": 19,
+    "slug": "image-communities",
+    "name": "图片社区",
+    "description": "收录各类图片分享与社交平台，适合摄影师、设计师和视觉爱好者。",
+    "showOnHome": false
+  },
+  {
+    "id": 20,
+    "slug": "illustration",
+    "name": "插画设计",
+    "description": "汇集插画设计资源、灵感、素材与社区，适合插画师、设计师和爱好者寻找创作参考与工具。",
+    "showOnHome": false
+  },
+  {
+    "id": 21,
+    "slug": "logo-generators",
+    "name": "LOGO 生成设计",
+    "description": "收录各类在线LOGO设计和生成工具，帮助用户快速创建品牌标识。",
+    "showOnHome": false
+  },
+  {
+    "id": 22,
+    "slug": "open-source-projects",
+    "name": "开源项目",
+    "description": "汇集了优秀的开源项目介绍、代码托管平台与社区，帮助开发者发现、学习和贡献开源项目。",
+    "showOnHome": false
+  },
+  {
+    "id": 23,
+    "slug": "embedded-systems",
+    "name": "嵌入式",
+    "description": "提供嵌入式系统开发资源、教程、工具和社区的平台，适合硬件工程师和嵌入式开发者。",
+    "showOnHome": false
+  },
+  {
+    "id": 24,
+    "slug": "prompt-tools",
+    "name": "提示词工具",
+    "description": "收集和展示各类AI提示词（Prompt）工具，帮助用户更高效地使用AI生成内容，适合内容创作者和AI爱好者。",
+    "showOnHome": false
+  },
+  {
+    "id": 25,
+    "slug": "life-tools",
+    "name": "生活工具",
+    "description": "包含日常生活常用的在线工具，如日历、天气、闹钟、计算器等，帮助用户高效处理日常事务。",
+    "showOnHome": false
+  },
+  {
+    "id": 26,
+    "slug": "weather",
+    "name": "天气网站",
+    "description": "提供天气预报、实时天气信息和气象数据的网站集合，适合日常查看天气情况。",
+    "showOnHome": false
+  },
+  {
+    "id": 27,
+    "slug": "game-resources",
+    "name": "游戏资源",
+    "description": "游戏资源网站，包括游戏素材、音乐、关卡设计等资源，适合游戏开发者和爱好者。",
+    "showOnHome": false
+  },
+  {
+    "id": 28,
+    "slug": "emulators",
+    "name": "模拟器",
+    "description": "汇集各类模拟器资源，包括游戏机模拟器、操作系统模拟器等，适合游戏玩家和开发者。",
+    "showOnHome": false
+  },
+  {
+    "id": 29,
+    "slug": "retro-games",
+    "name": "怀旧游戏",
+    "description": "收录经典老游戏、复古游戏资源及相关社区，适合怀旧玩家回味童年时光。",
+    "showOnHome": false
+  },
+  {
+    "id": 30,
+    "slug": "science-education",
+    "name": "科普教育",
+    "description": "涵盖科学知识普及、教育学习类网站，适合学生、教师及对科学感兴趣的公众。",
+    "showOnHome": true
+  },
+  {
+    "id": 31,
+    "slug": "fantasy-culture",
+    "name": "奇幻文化",
+    "description": "收录与奇幻文化相关的网站，涵盖奇幻文学、影视、游戏、艺术等资源，适合奇幻爱好者探索。",
+    "showOnHome": false
+  },
+  {
+    "id": 32,
+    "slug": "ai-images",
+    "name": "AI图片",
+    "description": "收录AI生成图片的工具、平台与资源，适合设计师、创意工作者和AI爱好者探索图像生成技术。",
+    "showOnHome": false
+  },
+  {
+    "id": 33,
+    "slug": "image-editing",
+    "name": "图片处理",
+    "description": "收录在线图片编辑、压缩、格式转换、背景移除等工具，适合设计师和普通用户快速处理图片。",
+    "showOnHome": false
+  },
+  {
+    "id": 34,
+    "slug": "low-code",
+    "name": "低代码",
+    "description": "汇集低代码和无代码开发平台，帮助开发者与业务人员快速构建应用、自动化流程，无需编写大量代码。",
+    "showOnHome": false
+  },
+  {
+    "id": 35,
+    "slug": "android-apps",
+    "name": "安卓应用",
+    "description": "收录各类优质安卓应用，涵盖工具、娱乐、学习等分类，助你发现高效实用的手机软件。",
+    "showOnHome": false
+  },
+  {
+    "id": 36,
+    "slug": "ios-apps",
+    "name": "iOS应用",
+    "description": "收集与iOS应用相关的推荐、资源、工具或评测网站，适用于iOS开发者、应用爱好者和用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 37,
+    "slug": "resources",
+    "name": "资源网站",
+    "description": "汇聚各类实用资源，包括设计素材、学习资料、开发工具、模板文档等，适合设计师、开发者及内容创作者高效获取所需资源。",
+    "showOnHome": true
+  },
+  {
+    "id": 38,
+    "slug": "software-tools",
+    "name": "软件工具",
+    "description": "收录各类实用软件工具，包括系统工具、日常应用等，适合需要提升电脑使用效率的用户。",
+    "showOnHome": false
+  },
+  {
+    "id": 39,
+    "slug": "ai-music",
+    "name": "AI音乐",
+    "description": "汇集AI音乐生成、创作与编辑工具，适合音乐爱好者和创作者探索人工智能在音乐领域的应用。",
+    "showOnHome": false
+  },
+  {
+    "id": 40,
+    "slug": "astronomy-geography",
+    "name": "天文地理",
+    "description": "包含天文观测、地理信息、地球科学等网站，适合天文和地理爱好者探索宇宙与地球奥秘。",
+    "showOnHome": false
+  },
+  {
+    "id": 41,
+    "slug": "classic-culture",
+    "name": "经典文化",
+    "description": "收录与经典文化相关的网站，包括古典文学、历史、艺术、哲学等资源，适合文化爱好者和学习者。",
+    "showOnHome": false
+  }
+]

@@ -1,0 +1,130 @@
+<div class="image-lightbox" data-image-lightbox hidden>
+  <div class="image-lightbox__backdrop" data-lightbox-close></div>
+  <figure class="image-lightbox__panel">
+    <button type="button" class="image-lightbox__close" data-lightbox-close aria-label="关闭">×</button>
+    <button type="button" class="image-lightbox__nav image-lightbox__nav--prev" data-lightbox-prev aria-label="上一张">‹</button>
+    <img alt="" data-lightbox-image />
+    <button type="button" class="image-lightbox__nav image-lightbox__nav--next" data-lightbox-next aria-label="下一张">›</button>
+    <figcaption class="image-lightbox__caption" data-lightbox-caption></figcaption>
+  </figure>
+</div>
+
+<script is:inline>
+  if (!window.__haiqusheImageLightbox) {
+    window.__haiqusheImageLightbox = true;
+    let lightboxItems = [];
+    let lightboxIndex = 0;
+
+    const getLightboxParts = () => {
+      const lightbox = document.querySelector("[data-image-lightbox]");
+      const image = document.querySelector("[data-lightbox-image]");
+      const caption = document.querySelector("[data-lightbox-caption]");
+      const prev = document.querySelector("[data-lightbox-prev]");
+      const next = document.querySelector("[data-lightbox-next]");
+
+      if (!(lightbox instanceof HTMLElement) || !(image instanceof HTMLImageElement)) return null;
+      if (!(caption instanceof HTMLElement) || !(prev instanceof HTMLButtonElement) || !(next instanceof HTMLButtonElement)) return null;
+
+      return { lightbox, image, caption, prev, next };
+    };
+
+    const renderLightbox = () => {
+      const parts = getLightboxParts();
+      const item = lightboxItems[lightboxIndex];
+      if (!parts || !item) return;
+
+      parts.image.src = item.src;
+      parts.image.alt = item.alt;
+      parts.caption.textContent = lightboxItems.length > 1 ? `${lightboxIndex + 1} / ${lightboxItems.length}` : "";
+      parts.prev.hidden = lightboxItems.length <= 1;
+      parts.next.hidden = lightboxItems.length <= 1;
+    };
+
+    const openLightbox = (trigger) => {
+      const parts = getLightboxParts();
+      if (!parts) return;
+
+      const group = trigger.dataset.lightboxGroup;
+      const triggers = group
+        ? Array.from(document.querySelectorAll("[data-lightbox-trigger]")).filter(
+            (item) => item instanceof HTMLElement && item.dataset.lightboxGroup === group,
+          )
+        : [trigger];
+
+      lightboxItems = triggers
+        .filter((item) => item instanceof HTMLElement)
+        .map((item) => ({
+          src: item.dataset.lightboxSrc || "",
+          alt: item.dataset.lightboxAlt || "",
+        }))
+        .filter((item) => item.src);
+
+      lightboxIndex = Math.max(0, triggers.indexOf(trigger));
+      if (lightboxItems.length === 0) return;
+
+      renderLightbox();
+      parts.lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+    };
+
+    const closeLightbox = () => {
+      const parts = getLightboxParts();
+      if (!parts) return;
+
+      parts.lightbox.hidden = true;
+      parts.image.removeAttribute("src");
+      parts.image.alt = "";
+      parts.caption.textContent = "";
+      lightboxItems = [];
+      lightboxIndex = 0;
+      document.body.style.overflow = "";
+    };
+
+    const moveLightbox = (step) => {
+      const parts = getLightboxParts();
+      if (!parts || parts.lightbox.hidden || lightboxItems.length <= 1) return;
+
+      lightboxIndex = (lightboxIndex + step + lightboxItems.length) % lightboxItems.length;
+      renderLightbox();
+    };
+
+    document.addEventListener("click", (event) => {
+      const trigger = event.target instanceof Element ? event.target.closest("[data-lightbox-trigger]") : null;
+      if (trigger instanceof HTMLElement) {
+        event.preventDefault();
+        openLightbox(trigger);
+        return;
+      }
+
+      const closeTarget = event.target instanceof Element ? event.target.closest("[data-lightbox-close]") : null;
+      if (closeTarget) {
+        closeLightbox();
+        return;
+      }
+
+      const prevTarget = event.target instanceof Element ? event.target.closest("[data-lightbox-prev]") : null;
+      if (prevTarget) {
+        moveLightbox(-1);
+        return;
+      }
+
+      const nextTarget = event.target instanceof Element ? event.target.closest("[data-lightbox-next]") : null;
+      if (nextTarget) {
+        moveLightbox(1);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const lightbox = document.querySelector("[data-image-lightbox]");
+      if (!(lightbox instanceof HTMLElement) || lightbox.hidden) return;
+
+      if (event.key === "Escape") {
+        closeLightbox();
+      } else if (event.key === "ArrowLeft") {
+        moveLightbox(-1);
+      } else if (event.key === "ArrowRight") {
+        moveLightbox(1);
+      }
+    });
+  }
+</script>

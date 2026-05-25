@@ -1,0 +1,41 @@
+---
+import CategoryCard from "../../components/CategoryCard.astro";
+import CollectionSearch from "../../components/CollectionSearch.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { allCategories, getSitesByCategory } from "../../lib/content";
+
+const categoryOptions = allCategories.map((category) => ({
+  value: category.slug,
+  label: category.name,
+  href: `/categories/${category.slug}/`,
+  keywords: category.description,
+}));
+---
+
+<BaseLayout title="分类">
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Categories</p>
+      <h1>分类</h1>
+      <p>按主题浏览海趣社收录的有趣实用网站。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <CollectionSearch
+      target="categories"
+      placeholder="输入分类名称或说明"
+      options={categoryOptions}
+      mode="navigate"
+    />
+    <div class="taxonomy-grid taxonomy-grid--categories" data-search-scope="categories">
+      {allCategories.map((category) => (
+        <CategoryCard
+          category={category}
+          count={getSitesByCategory(category.slug).length}
+          searchable
+        />
+      ))}
+    </div>
+  </section>
+</BaseLayout>

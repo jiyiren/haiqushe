@@ -1,0 +1,46 @@
+---
+import CollectionSearch from "../../components/CollectionSearch.astro";
+import SiteCard from "../../components/SiteCard.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getAllTags, getCategoriesForSite, getSitesByTag } from "../../lib/content";
+
+export function getStaticPaths() {
+  return getAllTags().map((tag) => ({
+    params: { tag: encodeURIComponent(tag.name) },
+    props: { tag: tag.name, count: tag.count },
+  }));
+}
+
+const { tag, count } = Astro.props;
+const sites = getSitesByTag(tag);
+const siteOptions = sites.map((site) => {
+  const categories = getCategoriesForSite(site);
+  return {
+    value: site.slug,
+    label: site.name,
+    href: `/sites/${site.slug}/`,
+    keywords: [site.summary, ...categories.map((item) => item.name), ...site.tags].join(" "),
+  };
+});
+---
+
+<BaseLayout title={`标签：${tag}`} description={`海趣社中带有 ${tag} 标签的网站。`}>
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Tag</p>
+      <h1>{tag}</h1>
+      <p>共收录 {count} 个相关网站。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <CollectionSearch
+      target="tag-sites"
+      placeholder={`输入关键词筛选 ${tag} 标签中的网站`}
+      options={siteOptions}
+    />
+    <div class="card-grid" data-search-scope="tag-sites">
+      {sites.map((site) => <SiteCard site={site} />)}
+    </div>
+  </section>
+</BaseLayout>

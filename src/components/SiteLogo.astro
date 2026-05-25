@@ -1,0 +1,26 @@
+---
+interface Props {
+  name: string;
+  logo?: string | null;
+  size?: number;
+  loading?: "eager" | "lazy";
+}
+
+const { name, logo, size = 44, loading = "lazy" } = Astro.props;
+const normalizedName = name.trim();
+const initial = Array.from(normalizedName)[0]?.toLocaleUpperCase("zh-CN") ?? "?";
+const hasLogo = typeof logo === "string" && logo.trim().length > 0;
+const palette = ["#16756b", "#0f766e", "#2563eb", "#7c3aed", "#c2410c", "#be123c", "#0f514a", "#b45309"];
+const colorIndex = Array.from(normalizedName).reduce((sum, char) => sum + char.codePointAt(0)!, 0) % palette.length;
+const background = palette[colorIndex];
+const fontSize = Math.max(14, Math.round(size * 0.42));
+const style = `--site-logo-size: ${size}px; --site-logo-bg: ${background}; --site-logo-font-size: ${fontSize}px;`;
+---
+
+{
+  hasLogo ? (
+    <img class="site-logo" src={logo} alt="" width={size} height={size} loading={loading} style={style} />
+  ) : (
+    <span class="site-logo site-logo--fallback" aria-hidden="true" style={style}>{initial}</span>
+  )
+}

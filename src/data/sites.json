@@ -1,0 +1,2107 @@
+[
+  {
+    "id": 68,
+    "slug": "animagraffs",
+    "name": "Animagraffs",
+    "url": "https://animagraffs.com",
+    "summary": "通过生动图解和详细说明，向公众科普各种产品的工作原理，适合所有年龄段。",
+    "description": "Animagraffs 专注于以动画图解形式揭示日常物品与技术的运作机制，将复杂原理转化为直观视觉内容。它涵盖机械、电子、自然现象等多领域，激发科学探索热情，是学生和爱好者的理想学习资源。",
+    "category": [
+      "science-education"
+    ],
+    "tags": [
+      "科普",
+      "图解",
+      "工作原理",
+      "科学教育",
+      "可视化"
+    ],
+    "logo": "https://img.hackersee.com/file/1779613294756_202605241701684.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779613209906_202605241700786.webp",
+      "https://img.hackersee.com/file/1779613285189_202605241701566.webp",
+      "https://img.hackersee.com/file/1779613223843_202605241700271.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 67,
+    "slug": "littlebigworld",
+    "name": "Little Big World",
+    "url": "https://littlebigworld.de",
+    "summary": "运用移轴摄影、无人机和延迟摄影技术，将世界美景以微缩模型形式呈现，创造梦幻视觉效果。",
+    "description": "Little Big World 通过独特的移轴摄影、无人机航拍和延迟摄影技术，将宏大的自然景观与城市风光转化为微缩模型般的视觉效果。该网站精选全球各地美丽地点，以梦幻般的俯视角度和浅景深手法，为观众带来既真实又超现实的视觉体验。",
+    "category": [
+      "photography",
+      "fun-websites",
+      "resources"
+    ],
+    "tags": [
+      "移轴摄影",
+      "无人机航拍",
+      "微缩效果",
+      "景观摄影",
+      "视觉创意"
+    ],
+    "logo": "https://img.hackersee.com/file/1779613176926_202605241659233.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779613144803_202605241658265.webp",
+      "https://img.hackersee.com/file/1779613147084_202605241658325.webp",
+      "https://img.hackersee.com/file/1779613155155_202605241659297.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 66,
+    "slug": "coding-kitty",
+    "name": "Coding Kitty",
+    "url": "https://hostrider.com",
+    "summary": "用户敲击键盘时，屏幕上的猫会同步敲击，提供轻松解压的互动体验。",
+    "description": "Coding Kitty 是一个有趣的互动网站，用户在敲击键盘时，屏幕上的猫也会随之敲击，为用户提供一种轻松的解压体验。这个网站通过简单的互动设计，帮助用户在编程或工作之余放松心情，增加乐趣。",
+    "category": [
+      "decompression-websites",
+      "fun-websites"
+    ],
+    "tags": [
+      "解压",
+      "互动",
+      "猫",
+      "键盘",
+      "趣味"
+    ],
+    "logo": "https://img.hackersee.com/file/1779613110684_202605241658207.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779613091757_202605241658274.webp",
+      "https://img.hackersee.com/file/1779613095736_202605241658377.webp",
+      "https://img.hackersee.com/file/1779613098551_202605241658437.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 65,
+    "slug": "ytenx",
+    "name": "韵典网",
+    "url": "https://ytenx.org",
+    "summary": "韵典网是一个全面的韵书查询工具，涵盖广韵、中原音韵等多种音韵体系，方便用户快速查找和对比古代音韵信息。",
+    "description": "韵典网汇集了广韵、中原音韵、洪武正韵笺、分韵撮要和上古音系等多部重要韵书的内容，为语言学研究者、文学爱好者及古代音韵学习者提供便捷的在线查询平台。用户可高效检索和比对不同韵书的音韵资料，助力深入理解中国古代音韵系统。",
+    "category": [
+      "classic-culture"
+    ],
+    "tags": [
+      "韵书",
+      "音韵",
+      "古代汉语",
+      "语言学",
+      "查询工具"
+    ],
+    "logo": "https://img.hackersee.com/file/1779613056409_202605241657273.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779613013901_202605241656575.webp",
+      "https://img.hackersee.com/file/1779613020368_202605241656631.webp",
+      "https://img.hackersee.com/file/1779613025582_202605241656217.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 64,
+    "slug": "submarine-cable-map",
+    "name": "全球海底光缆地图",
+    "url": "https://he.net/3d-map",
+    "summary": "交互式3D地图，展示全球海底光缆与核心机房的分布，直观呈现通信网络基础设施布局。",
+    "description": "该网站提供交互式地球界面，用户可查看全球海底光缆的走向与连接点，以及核心机房位置。适合研究全球通信网络、地理信息系统的专业人士，帮助理解通信网络的复杂性与重要性。",
+    "category": [
+      "astronomy-geography",
+      "fun-websites",
+      "resources"
+    ],
+    "tags": [
+      "海底光缆",
+      "通信网络",
+      "交互地图",
+      "网络基础设施",
+      "地理信息"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612943079_202605241655225.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612914545_202605241655624.webp",
+      "https://img.hackersee.com/file/1779612914693_202605241655500.webp",
+      "https://img.hackersee.com/file/1779612925549_202605241655693.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 63,
+    "slug": "facesofopensource",
+    "name": "开源人物肖像网",
+    "url": "https://facesofopensource.com",
+    "summary": "专注收集开源社区重要人物肖像，记录技术领域贡献者的平台。",
+    "description": "通过摄影展示开源革命中关键人物的肖像，彰显他们在技术行业的贡献与影响。适合了解开源历史及人物。",
+    "category": [
+      "photography",
+      "open-source-projects",
+      "fun-websites",
+      "resources"
+    ],
+    "tags": [
+      "开源",
+      "人物肖像",
+      "摄影",
+      "社区",
+      "技术贡献"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612883649_202605241654694.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612848321_202605241653011.webp",
+      "https://img.hackersee.com/file/1779612852747_202605241654193.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 62,
+    "slug": "mechkeys",
+    "name": "机械键盘收集站",
+    "url": "https://scrapbox.io/MECHKEYS",
+    "summary": "专注于展示设计独特的机械键盘，提供图片、品牌及用户分享，为键盘爱好者提供参考。",
+    "description": "该网站收集了大量设计独特的机械键盘，涵盖多种品牌与定制款式，配有丰富的图片。用户可浏览键盘的功能特点，并参考其他用户的评论与使用体验，为购买决策提供帮助。网站旨在推广键盘文化，强调打字体验与个性化。",
+    "category": [
+      "creative-tools",
+      "life-tools",
+      "fun-websites",
+      "resources"
+    ],
+    "tags": [
+      "机械键盘",
+      "键盘收集",
+      "定制键盘",
+      "键盘文化",
+      "打字体验"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612771351_202605241652940.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612744971_202605241652945.webp",
+      "https://img.hackersee.com/file/1779612747851_202605241652311.webp",
+      "https://img.hackersee.com/file/1779612754382_202605241652406.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 61,
+    "slug": "urongda",
+    "name": "中国大学矢量校徽合集",
+    "url": "https://urongda.com",
+    "summary": "提供中国各大学矢量校徽免费下载，界面简洁，搜索便捷，适合设计师和教育工作者使用。",
+    "description": "该网站收集了众多中国大学的矢量校徽，均为高品质矢量格式，支持免费下载。界面简洁明了，搭配强大的搜索功能，用户可快速定位所需校徽。适用于各类设计项目、教材制作及校园文化展示。",
+    "category": [
+      "design",
+      "creative-tools",
+      "resources",
+      "fun-websites"
+    ],
+    "tags": [
+      "大学校徽",
+      "矢量图",
+      "免费下载",
+      "设计素材",
+      "教育资源"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612709133_202605241651598.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612666541_202605241650029.webp",
+      "https://img.hackersee.com/file/1779612668125_202605241651172.webp",
+      "https://img.hackersee.com/file/1779612671822_202605241651566.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 60,
+    "slug": "suzhou-library-ancient-books",
+    "name": "苏州图书馆古籍数据库",
+    "url": "https://fzk.szlib.com/pc/home",
+    "summary": "苏州图书馆旗下的专业古籍在线资源平台，收录珍贵文献，支持多种检索与浏览方式。",
+    "description": "为古籍爱好者和研究者提供海量数字化古籍资源，可通过关键词搜索或分类目录快速查找所需文献，是研究中国传统文化的重要工具。",
+    "category": [
+      "classic-culture"
+    ],
+    "tags": [
+      "古籍",
+      "数字图书馆",
+      "文献检索",
+      "苏州",
+      "文化遗产"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612603635_202605241649695.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612550415_202605241649424.webp",
+      "https://img.hackersee.com/file/1779612557759_202605241649140.webp",
+      "https://img.hackersee.com/file/1779612566187_202605241649467.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 59,
+    "slug": "laohuabao",
+    "name": "老画报",
+    "url": "https://laohuabao.com",
+    "summary": "老画报网站专注于老连环画和漫画的欣赏与交流，提供经典作品浏览、下载和社区分享功能。",
+    "description": "老画报致力于连环画与漫画的数字化保存，用户可免费浏览、下载大量经典老连环画，深入了解中国传统文化与历史。同时，网站设有社区板块，便于爱好者互动交流。",
+    "category": [
+      "classic-culture",
+      "resources",
+      "fun-websites"
+    ],
+    "tags": [
+      "老连环画",
+      "漫画",
+      "传统文化",
+      "数字收藏",
+      "社区交流"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612475864_202605241647150.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612444849_202605241647201.webp",
+      "https://img.hackersee.com/file/1779612444609_202605241647613.webp",
+      "https://img.hackersee.com/file/1779612522482_202605241648435.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 58,
+    "slug": "neal-fun",
+    "name": "Neal.fun",
+    "url": "https://neal.fun",
+    "summary": "一个充满趣味的游戏网站，通过互动小游戏带来乐趣与启发，涵盖教育、娱乐和创意。",
+    "description": "Neal.fun 提供多种简单易懂的互动小游戏，涵盖教育、娱乐和创意等多个方面，适合各个年龄段。用户可以在玩乐中学习新知识，每个游戏都设计得精巧有趣。",
+    "category": [
+      "games",
+      "fun-websites"
+    ],
+    "tags": [
+      "小游戏",
+      "教育",
+      "创意",
+      "趣味",
+      "互动"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612369965_202605241645521.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612344887_202605241645119.webp",
+      "https://img.hackersee.com/file/1779612393176_202605241646198.webp",
+      "https://img.hackersee.com/file/1779612408869_202605241646330.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 57,
+    "slug": "four-classics",
+    "name": "四大名著解读",
+    "url": "https://sdmz.cn",
+    "summary": "提供《红楼梦》《三国演义》《水浒传》《西游记》的电子书、音频、图片及地图资源，助你深入理解四大名著。",
+    "description": "四大名著网站整合了《红楼梦》、《三国演义》、《水浒传》和《西游记》的丰富资源，包括电子书、音频、图片和地理地图。用户可以探索人物、故事情节，并通过地图功能了解故事发生的地理位置，是学习四大名著的综合平台。",
+    "category": [
+      "classic-culture"
+    ],
+    "tags": [
+      "四大名著",
+      "红楼梦",
+      "三国演义",
+      "水浒传",
+      "西游记"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612313374_202605241645208.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612197127_202605241643504.webp",
+      "https://img.hackersee.com/file/1779612220272_202605241643237.webp",
+      "https://img.hackersee.com/file/1779612282834_202605241644210.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 56,
+    "slug": "nipponcolors",
+    "name": "Nippon Colors",
+    "url": "https://nipponcolors.com",
+    "summary": "提供日本传统色彩名称和色值的配色参考网站，帮助设计师获取配色灵感。",
+    "description": "Nippon Colors 是一个专注于日本传统色彩的配色参考平台，收录了数百种传统颜色名称及其对应的色值。用户可浏览色卡、查看颜色详情，并直接复制代码用于设计项目。该网站旨在推广和传承日本传统色彩文化，适合设计师、艺术家和色彩爱好者使用。",
+    "category": [
+      "design",
+      "creative-tools",
+      "fun-websites"
+    ],
+    "tags": [
+      "日本传统色",
+      "配色",
+      "设计工具",
+      "色彩参考",
+      "色值"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612124145_202605241641707.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612096694_202605241641834.webp",
+      "https://img.hackersee.com/file/1779612131655_202605241642669.webp",
+      "https://img.hackersee.com/file/1779612152718_202605241642790.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 55,
+    "slug": "getty-museum",
+    "name": "盖蒂博物馆",
+    "url": "https://www.getty.edu",
+    "summary": "数字化世界级艺术品库，提供不同时期与文化背景的艺术作品在线欣赏及详细背景资料。",
+    "description": "盖蒂博物馆数字化平台展示馆藏艺术品，涵盖绘画、雕塑、摄影等。每件作品配有详尽信息与历史背景，帮助用户深入理解艺术背后的故事。",
+    "category": [
+      "classic-culture",
+      "photography"
+    ],
+    "tags": [
+      "艺术博物馆",
+      "数字化",
+      "艺术品",
+      "在线欣赏"
+    ],
+    "logo": "https://img.hackersee.com/file/1779612039637_202605241640331.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779612021765_202605241640744.webp",
+      "https://img.hackersee.com/file/1779612051954_202605241640428.webp",
+      "https://img.hackersee.com/file/1779612068337_202605241640008.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 54,
+    "slug": "chinese-font",
+    "name": "中文网字计划",
+    "url": "https://chinese-font.netlify.app",
+    "summary": "专注中文字体的资源站点，为开发者提供丰富字体与免费CDN服务。",
+    "description": "收录大量优质中文字体，提供便捷的CDN加速，便于网站集成。适合需要个性化字体的前端开发者。",
+    "category": [
+      "design",
+      "creative-tools",
+      "classic-culture"
+    ],
+    "tags": [
+      "中文字体",
+      "字体资源",
+      "开发者工具"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611941406_202605241638855.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611928923_202605241638091.webp",
+      "https://img.hackersee.com/file/1779611960355_202605241639000.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 53,
+    "slug": "ipanda",
+    "name": "熊猫频道",
+    "url": "https://ipanda.com",
+    "summary": "中央广播电视总台推出的大熊猫主题新媒体平台，通过多终端多语种直播、视频和图文，传播大熊猫知识与文化。",
+    "description": "熊猫频道让用户观看大熊猫的实时直播、短视频和图文内容，深入了解其生活习性与保护现状。平台互动功能鼓励用户参与，提升对濒危物种的保护意识。",
+    "category": [
+      "fun-websites",
+      "healing-websites"
+    ],
+    "tags": [
+      "熊猫",
+      "大熊猫",
+      "直播",
+      "新媒体",
+      "保护"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611839679_202605241637102.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611818500_202605241636492.webp",
+      "https://img.hackersee.com/file/1779611854996_202605241637604.webp",
+      "https://img.hackersee.com/file/1779611869609_202605241637661.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 52,
+    "slug": "retire",
+    "name": "躺平计算器",
+    "url": "https://retire.money",
+    "summary": "评估退休生活所需资金，助你实现财务自由。",
+    "description": "用户输入当前收入、支出和年龄，网站计算出达到财务自由所需的储蓄信息。帮助规划退休生活。",
+    "category": [
+      "life-tools",
+      "productivity-tools",
+      "fun-websites"
+    ],
+    "tags": [
+      "退休规划",
+      "财务自由",
+      "资金计算",
+      "储蓄",
+      "理财"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611745375_202605241635304.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611716261_202605241635038.webp",
+      "https://img.hackersee.com/file/1779611769069_202605241635900.webp",
+      "https://img.hackersee.com/file/1779611786132_202605241636584.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 51,
+    "slug": "legacysurvey",
+    "name": "Legacy Survey 夜空视图",
+    "url": "https://viewer.legacysurvey.org",
+    "summary": "高分辨率夜空图像，包含超过十亿个星系，展示天空三分之一景象，可放大探索。",
+    "description": "提供10万亿像素的夜空全景图，用户可自由浏览并放大查看星系细节，是天文爱好者的探索工具。",
+    "category": [
+      "fun-websites",
+      "astronomy-geography",
+      "science-education"
+    ],
+    "tags": [
+      "天文",
+      "星空",
+      "星系",
+      "高分辨率",
+      "探索"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611648180_202605241634186.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611553240_202605241632429.webp",
+      "https://img.hackersee.com/file/1779611668788_202605241634184.webp",
+      "https://img.hackersee.com/file/1779611682946_202605241634957.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 50,
+    "slug": "tianyin",
+    "name": "天音",
+    "url": "https://tianyin.163.com",
+    "summary": "网易云天音是一个AI创作音乐平台，利用人工智能技术生成原创音乐作品。",
+    "description": "用户可通过选择音乐风格、节奏和情感等参数，AI自动创作出独特的音乐作品。适合快速生成背景音乐或灵感试听。",
+    "category": [
+      "ai-music",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI音乐",
+      "音乐生成",
+      "网易",
+      "原创音乐",
+      "智能创作"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611481872_202605241631998.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611463154_202605241630134.webp",
+      "https://img.hackersee.com/file/1779611487378_202605241631895.webp",
+      "https://img.hackersee.com/file/1779611508019_202605241631703.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 49,
+    "slug": "appstorrent",
+    "name": "Appstorrent",
+    "url": "https://appstorrent.ru",
+    "summary": "专为 Mac 用户提供数百款免费 macOS 应用、游戏和插件的下载平台，无需注册即可获取高质量解锁版软件。",
+    "description": "Appstorrent 汇集 TNT、HCiSO 等知名发布组的软件资源，确保高质量与安全性。用户无需登录即可免费下载解锁版应用，覆盖生产力、创意、游戏等多类别，是 Mac 用户获取优质软件的便捷选择。",
+    "category": [
+      "resources",
+      "game-resources",
+      "software-tools"
+    ],
+    "tags": [
+      "Mac应用",
+      "免费下载",
+      "解锁版",
+      "TNT",
+      "软件资源",
+      "破解"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611407193_202605241630095.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611357515_202605241629426.webp",
+      "https://img.hackersee.com/file/1779611395980_202605241629920.webp",
+      "https://img.hackersee.com/file/1779611426811_202605241630407.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 48,
+    "slug": "blacktealab",
+    "name": "红茶研究室",
+    "url": "https://blacktealab.com",
+    "summary": "性玩具研究与评测网站，提供丰富产品信息、使用建议及详细使用报告，非常适合新手用户了解选购。",
+    "description": "红茶研究室专注于性玩具领域的研究与评测，网站收录了大量产品信息，从功能、材质到使用体验均有详细分析。用户可参考真实使用报告，结合使用建议做出合适选择。特别适合新手用户入门，帮助消除疑虑。",
+    "category": [
+      "life-tools",
+      "fun-websites"
+    ],
+    "tags": [
+      "性玩具",
+      "评测",
+      "产品信息",
+      "使用建议",
+      "新手入门"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611254957_202605241627820.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611264506_202605241627996.webp",
+      "https://img.hackersee.com/file/1779611274192_202605241627724.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 47,
+    "slug": "moondream",
+    "name": "MoonDream",
+    "url": "https://moondream.ai",
+    "summary": "一个强大的视觉大语言模型，通过对话理解图片内容和复杂场景。",
+    "description": "MoonDream 是开源的视觉大语言模型，能够识别图片中的物体并理解复杂场景。用户可通过直接对话获取图片的详细信息和分析，适合图像处理与人工智能领域的创新应用。",
+    "category": [
+      "ai-tools",
+      "ai-images",
+      "open-source-projects"
+    ],
+    "tags": [
+      "图片理解",
+      "视觉模型",
+      "开源",
+      "对话",
+      "图像分析"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611126123_202605241625833.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611110821_202605241625580.webp",
+      "https://img.hackersee.com/file/1779611134568_202605241625212.webp",
+      "https://img.hackersee.com/file/1779611157980_202605241625997.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 46,
+    "slug": "9-gongge-bizhi",
+    "name": "9宫格壁纸",
+    "url": "https://guozhivip.com/bz",
+    "summary": "提供免费高清壁纸的网站，涵盖风景、动漫、艺术等多种风格，界面简洁，定期更新，适合个性化桌面和手机背景。",
+    "description": "9宫格壁纸是一个专注于提供免费高清壁纸的网站，用户可找到丰富多样的壁纸资源，包括风景、动漫、艺术等风格。界面简洁明了，便于快速浏览和下载；定期更新内容，满足用户对新壁纸的需求，适合个性化桌面和手机背景。",
+    "category": [
+      "image-communities",
+      "wallpapers"
+    ],
+    "tags": [
+      "壁纸",
+      "高清",
+      "免费",
+      "风景",
+      "动漫"
+    ],
+    "logo": "https://img.hackersee.com/file/1779611064123_202605241624963.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779611042198_202605241623044.webp",
+      "https://img.hackersee.com/file/1779611050231_202605241624783.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 45,
+    "slug": "logisticsartproject",
+    "name": "物流艺术",
+    "url": "https://logisticsartproject.com",
+    "summary": "记录一个从斯德哥尔摩到深圳的快递旅程，展示物流运输的复杂性与全球化意义。",
+    "description": "该网站通过详细记录快递在37天内的运输过程，特别是海运阶段，揭示了国际物流的复杂性和挑战。用户可借此了解物流行业在现代经济中的重要性。",
+    "category": [
+      "fun-websites",
+      "life-tools"
+    ],
+    "tags": [
+      "物流艺术",
+      "快递旅程",
+      "国际物流",
+      "海运"
+    ],
+    "logo": "",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779610924854_202605241621630.webp",
+      "https://img.hackersee.com/file/1779610941879_202605241622948.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 44,
+    "slug": "earth-clock",
+    "name": "Earth Clock",
+    "url": "https://earthclock.cwandt.com",
+    "summary": "利用Google Earth卫星照片实时显示数字时间，带来全新的时间感知体验。",
+    "description": "Earth Clock通过动态更新的卫星图像，将全球各地的实时时间以数字形式呈现。用户可以看到例如16:33的时间通过卫星图片展示，创造了一种独特的时间可视化方式。",
+    "category": [
+      "fun-websites",
+      "creative-tools"
+    ],
+    "tags": [
+      "卫星图像",
+      "实时时间",
+      "数字时钟",
+      "创意工具",
+      "可视化"
+    ],
+    "logo": "https://img.hackersee.com/file/1779610879908_202605241621289.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779610842627_202605241620726.webp",
+      "https://img.hackersee.com/file/1779610850860_202605241620471.webp",
+      "https://img.hackersee.com/file/1779610861991_202605241620517.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 43,
+    "slug": "intel-virtual-museum",
+    "name": "英特尔虚拟博物馆",
+    "url": "https://virtualmuseum.intel.com",
+    "summary": "3D互动线上展厅，用户可虚拟漫步、与展品互动，了解英特尔历史与创新成就。",
+    "description": "英特尔虚拟博物馆是一个在线平台，通过3D互动游览方式，让用户虚拟参观英特尔公司的历史、创新和技术成就。用户可漫步博物馆楼层、与展品互动，并探索独家虚拟内容。",
+    "category": [
+      "fun-websites"
+    ],
+    "tags": [
+      "虚拟博物馆",
+      "3D互动",
+      "英特尔",
+      "科技历史",
+      "在线展览"
+    ],
+    "logo": "",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779610737017_202605241618502.webp",
+      "https://img.hackersee.com/file/1779610767710_202605241619619.webp",
+      "https://img.hackersee.com/file/1779610782928_202605241619661.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 42,
+    "slug": "gkd",
+    "name": "搞快点GKD",
+    "url": "https://gkd.li",
+    "summary": "基于无障碍的Android应用，提供高级选择器和自定义屏幕点击功能，通过订阅规则优化屏幕操作体验。",
+    "description": "搞快点GKD是一款基于Android无障碍服务的工具，支持高级选择器和自定义屏幕点击，用户可通过设置订阅规则高效执行重复性屏幕操作，适用于自动化点击、界面交互等场景。",
+    "category": [
+      "android-apps",
+      "productivity-tools"
+    ],
+    "tags": [
+      "无障碍",
+      "自动化点击",
+      "屏幕操作",
+      "Android工具",
+      "效率提升"
+    ],
+    "logo": "https://img.hackersee.com/file/1779610622153_202605241616559.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779610654346_202605241617518.webp",
+      "https://img.hackersee.com/file/1779610669082_202605241617548.webp",
+      "https://img.hackersee.com/file/1779610679597_202605241617439.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 41,
+    "slug": "bria-rmbg-2-0",
+    "name": "RMBG-2.0",
+    "url": "https://huggingface.co/spaces/briaai/BRIA-RMBG-2.0",
+    "summary": "基于深度学习的图片背景去除工具，上传图片即可自动精准移除背景，保留主体。",
+    "description": "RMBG-2.0是一款高效精准的背景移除模型，利用深度学习技术自动识别并去除图片背景，适用于各类复杂场景。用户无需任何操作，上传图片即可获得透明背景的主体图像，广泛应用于设计、电商等领域。",
+    "category": [
+      "ai-tools",
+      "creative-tools",
+      "productivity-tools",
+      "ai-images",
+      "image-editing"
+    ],
+    "tags": [
+      "背景移除",
+      "深度学习",
+      "AI工具",
+      "图片处理",
+      "透明背景"
+    ],
+    "logo": "",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779610106946_202605241608067.webp",
+      "https://img.hackersee.com/file/1779610121355_202605241608013.webp",
+      "https://img.hackersee.com/file/1779610141917_202605241608694.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 40,
+    "slug": "video-captioner",
+    "name": "卡卡字幕助手",
+    "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+    "summary": "基于大语言模型的智能字幕处理工具，支持语音识别、字幕生成、断句、优化和翻译的一站式服务。",
+    "description": "卡卡字幕助手利用大语言模型简化视频字幕制作，无需高配置设备即可完成从语音识别到字幕合成的全流程。用户可快速处理视频，提升字幕制作效率。",
+    "category": [
+      "ai-tools",
+      "productivity-tools",
+      "translation-tools",
+      "open-source-projects"
+    ],
+    "tags": [
+      "字幕处理",
+      "语音识别",
+      "AI工具",
+      "翻译",
+      "开源"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609947294_202605241605523.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609897044_202605241604085.webp",
+      "https://img.hackersee.com/file/1779609962550_202605241605927.webp",
+      "https://img.hackersee.com/file/1779609979751_202605241606231.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 39,
+    "slug": "cthulhuclub",
+    "name": "克苏鲁公社",
+    "url": "https://cthulhuclub.com",
+    "summary": "专注于克苏鲁神话和文化的社区网站，提供资料、小说、艺术作品和讨论区，供爱好者交流学习。",
+    "description": "克苏鲁公社是一个致力于克苏鲁神话及相关文化的社区网站，收录了丰富的克苏鲁神话资料、原创小说、艺术作品，并设有互动讨论区，方便爱好者深入探讨与分享。",
+    "category": [
+      "fantasy-culture"
+    ],
+    "tags": [
+      "克苏鲁神话",
+      "社区",
+      "资料",
+      "小说",
+      "艺术作品"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609795465_202605241603553.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609780411_202605241602954.webp",
+      "https://img.hackersee.com/file/1779609808184_202605241603949.webp",
+      "https://img.hackersee.com/file/1779609837865_202605241603053.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 38,
+    "slug": "plate-motion",
+    "name": "地球旧照",
+    "url": "https://3d-app.yunser.com/plateMotion",
+    "summary": "通过3D技术展示地球在不同历史时期的地理特征和环境变化，帮助理解自然与人类活动的影响。",
+    "description": "地球旧照是一个基于3D技术的交互平台，允许用户查看地球表面在历史时期的变化。它直观地呈现了大陆漂移、气候演变和人类活动对地貌的影响，适合教育、科普和地理爱好者探索。",
+    "category": [
+      "science-education"
+    ],
+    "tags": [
+      "地球变化",
+      "3D展示",
+      "历史地理",
+      "环境演变",
+      "科普教育"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609696809_202605241601854.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609667178_202605241601538.webp",
+      "https://img.hackersee.com/file/1779609702477_202605241601470.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 37,
+    "slug": "the-sea-we-breathe",
+    "name": "The Sea We Breathe",
+    "url": "https://bluemarinefoundation.com/the-sea-we-breathe",
+    "summary": "蓝海基金会发起的项目，旨在提高公众对海洋健康与人类生活关系的认识，强调海洋的生态关键作用。",
+    "description": "通过教育和宣传活动，该项目倡导保护海洋环境，以确保未来世代的生存与繁荣。它强调海洋在生产氧气、调节气候及维持生态平衡中的关键作用。",
+    "category": [
+      "science-education"
+    ],
+    "tags": [
+      "海洋保护",
+      "环境教育",
+      "生态平衡",
+      "气候调节",
+      "公众意识"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609553473_202605241559692.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609545019_202605241558475.webp",
+      "https://img.hackersee.com/file/1779609575069_202605241559561.webp",
+      "https://img.hackersee.com/file/1779609593891_202605241559839.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 36,
+    "slug": "famicn",
+    "name": "模拟器博物馆",
+    "url": "https://famicn.com",
+    "summary": "经典电子游戏模拟器平台，保存和展示怀旧游戏，支持任天堂、世嘉等平台，让玩家重温过去乐趣。",
+    "description": "模拟器博物馆专注于经典电子游戏模拟器，汇集了多种平台的模拟器资源，包括任天堂、世嘉等。用户可以通过该平台找到并运行众多经典游戏，体验怀旧游戏的魅力。",
+    "category": [
+      "emulators",
+      "retro-games",
+      "games",
+      "resources"
+    ],
+    "tags": [
+      "模拟器",
+      "经典游戏",
+      "怀旧",
+      "任天堂",
+      "世嘉"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609411632_202605241556158.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609368399_202605241556726.webp",
+      "https://img.hackersee.com/file/1779609428984_202605241556146.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 35,
+    "slug": "earth-nullschool",
+    "name": "全球天气",
+    "url": "https://earth.nullschool.net",
+    "summary": "实时全球气象可视化工具，动态展示风速、温度、湿度及海洋流动等数据。",
+    "description": "通过动态地图直观呈现全球天气数据，支持风速、温度、湿度、空气质量及海洋状态等多种模式。用户可选择不同时间和地点，观察气候变化及其影响，适合气象爱好者、研究人员及环保人士。",
+    "category": [
+      "weather",
+      "life-tools"
+    ],
+    "tags": [
+      "天气",
+      "气象可视化",
+      "全球",
+      "实时",
+      "动态地图"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609256700_202605241554223.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609234803_202605241553894.webp",
+      "https://img.hackersee.com/file/1779609264566_202605241554040.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 34,
+    "slug": "imageprompt",
+    "name": "图片提示词反推工具",
+    "url": "https://imageprompt.org",
+    "summary": "从图片中提取AI提示词，优化设计过程，提升创作效率。",
+    "description": "通过分析已有图像，自动生成详细描述性提示词，帮助用户激发创作灵感，优化AI绘图流程。支持多种图像格式，快速将视觉素材转化为可复用的文本指令。",
+    "category": [
+      "ai-tools",
+      "prompt-tools"
+    ],
+    "tags": [
+      "图片提示词反推",
+      "AI绘图",
+      "提示词提取",
+      "图像分析",
+      "灵感"
+    ],
+    "logo": "https://img.hackersee.com/file/1779609082310_202605241551053.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779609063926_202605241550107.webp",
+      "https://img.hackersee.com/file/1779609098061_202605241551396.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 33,
+    "slug": "dribbble",
+    "name": "Dribbble",
+    "url": "https://dribbble.com",
+    "summary": "全球知名的设计灵感分享平台，汇聚设计师和艺术家的创意作品，可浏览平面、插画、UI/UX等设计项目。",
+    "description": "Dribbble 是一个设计社区，设计师和艺术家在此展示作品，相互交流。用户可浏览最新设计趋势，寻找灵感，或展示自己的创意。涵盖平面设计、插画、品牌、UI/UX 等多领域。",
+    "category": [
+      "design",
+      "visual-inspiration",
+      "illustration"
+    ],
+    "tags": [
+      "设计灵感",
+      "平面设计",
+      "插画",
+      "UI/UX",
+      "创意作品"
+    ],
+    "logo": "https://img.hackersee.com/file/1779608830184_202605241547461.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779608846642_202605241547441.webp",
+      "https://img.hackersee.com/file/1779608871076_202605241547660.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 32,
+    "slug": "exlink-tool",
+    "name": "Exlink Tool",
+    "url": "https://github.com/physicsexpert/Exlink_Tool",
+    "summary": "一款嵌入式多功能调试器，设计优雅，集多种调试功能于一体，帮助开发者高效应对复杂环境。",
+    "description": "Exlink Tool 是一款专为嵌入式系统开发设计的调试器，集成多种调试功能，支持复杂调试场景。其设计简洁优雅，能够显著提升开发效率，是嵌入式工程师的有力工具。",
+    "category": [
+      "embedded-systems",
+      "developer",
+      "open-source-projects"
+    ],
+    "tags": [
+      "嵌入式",
+      "调试器",
+      "多功能",
+      "开源",
+      "开发工具"
+    ],
+    "logo": "https://img.hackersee.com/file/1779608691661_202605241544509.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779608710456_202605241544839.webp",
+      "https://img.hackersee.com/file/1779608723804_202605241545254.webp",
+      "https://img.hackersee.com/file/1779608740633_202605241545134.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 31,
+    "slug": "logo-mockup-generator",
+    "name": "LOGO 效果图生成器",
+    "url": "https://logosc.cn/design/mockup",
+    "summary": "在线LOGO效果图生成工具，一键生成带品牌LOGO的VI场景展示图，如杯子、鼠标垫等。",
+    "description": "用户上传LOGO图片，即可快速生成多种场景效果图，适用于企业品牌推广和商品展示。平台操作简便，提升品牌形象。",
+    "category": [
+      "logo-generators",
+      "design",
+      "creative-tools"
+    ],
+    "tags": [
+      "LOGO效果图",
+      "在线工具",
+      "品牌形象",
+      "场景展示",
+      "VI设计"
+    ],
+    "logo": "https://img.hackersee.com/file/1779608379318_202605241539776.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779608408133_202605241539500.webp",
+      "https://img.hackersee.com/file/1779608423363_202605241540706.webp",
+      "https://img.hackersee.com/file/1779608443697_202605241540430.webp",
+      "https://img.hackersee.com/file/1779608455228_202605241540181.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 30,
+    "slug": "gracg",
+    "name": "插画设计创意灵感",
+    "url": "https://gracg.com/gallery",
+    "summary": "专注于插画设计与创意灵感的网站，每日更新全球优秀插画作品，涵盖多种风格与主题。",
+    "description": "该网站每日更新，精选来自世界各地的插画作品，展示不同风格和主题的创意灵感。无论是寻找设计参考还是欣赏艺术，都能提供丰富的视觉资源。用户可以在这里找到灵感，提升自己的设计水平。网站还提供设计工具和素材资源，帮助设计师更好地完成作品。",
+    "category": [
+      "illustration",
+      "visual-inspiration"
+    ],
+    "tags": [
+      "插画设计",
+      "创意灵感",
+      "每日更新",
+      "全球作品",
+      "风格多样"
+    ],
+    "logo": "https://img.hackersee.com/file/1779608191893_202605241536322.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779608200746_202605241536388.webp",
+      "https://img.hackersee.com/file/1779608221949_202605241536435.webp",
+      "https://img.hackersee.com/file/1779608229535_202605241537359.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 29,
+    "slug": "konstantin",
+    "name": "Konstantin",
+    "url": "https://kkonst.com",
+    "summary": "Konstantin 设计工作室官网，以简洁创意设计著称，融合 Ruby、GraphQL、React 技术，红色调视觉强烈。",
+    "description": "Konstantin 是一家聚焦简洁与创意的工作室，官网采用 Ruby、GraphQL 和 React 构建，提供流畅体验。其设计以摄影与简洁风格为主，红色色彩营造强烈视觉冲击力。",
+    "category": [
+      "design",
+      "creative-tools"
+    ],
+    "tags": [
+      "设计工作室",
+      "简洁设计",
+      "Ruby",
+      "React",
+      "红色视觉"
+    ],
+    "logo": "https://img.hackersee.com/file/1779607808182_202605241529033.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779607877952_202605241531349.webp",
+      "https://img.hackersee.com/file/1779607921328_202605241531885.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 28,
+    "slug": "youxiake-photo",
+    "name": "游侠客摄影",
+    "url": "https://youxiake.net/gallery",
+    "summary": "展示和分享来自世界各地的优秀摄影作品，涵盖自然风光、人文纪实、城市建筑等主题。",
+    "description": "游侠客摄影是一个专注于摄影作品展示和分享的网站，用户可以浏览到涵盖自然风光、人文纪实、城市建筑等多元主题的高质量摄影作品，为摄影爱好者提供丰富的视觉灵感。",
+    "category": [
+      "visual-inspiration",
+      "image-communities"
+    ],
+    "tags": [
+      "摄影作品",
+      "自然风光",
+      "人文纪实",
+      "城市建筑",
+      "分享"
+    ],
+    "logo": "https://img.hackersee.com/file/1779607617430_202605241526119.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779607631398_202605241527101.webp",
+      "https://img.hackersee.com/file/1779607640992_202605241527215.webp",
+      "https://img.hackersee.com/file/1779607655760_202605241527201.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 27,
+    "slug": "3g-wallpapers",
+    "name": "3G壁纸网",
+    "url": "https://desk.3gbizhi.com",
+    "summary": "免费高清壁纸下载网站，支持智能手机和电脑，提供多种分类的壁纸资源。",
+    "description": "3G壁纸网汇集了大量高清图片，用户可根据设备类型和喜好选择合适的壁纸，无需注册即可免费下载。网站界面简洁，分类清晰，满足用户个性化装饰需求。",
+    "category": [
+      "wallpapers"
+    ],
+    "tags": [
+      "壁纸",
+      "高清",
+      "免费",
+      "手机壁纸",
+      "电脑壁纸"
+    ],
+    "logo": "https://img.hackersee.com/file/1779607418555_202605241523627.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779607429469_202605241523968.webp",
+      "https://img.hackersee.com/file/1779607455908_202605241524249.webp",
+      "https://img.hackersee.com/file/1779607465269_202605241524200.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 26,
+    "slug": "pot-app",
+    "name": "Pot",
+    "url": "https://pot-app.com",
+    "summary": "跨平台翻译工具，支持全局划词翻译、OCR识别、语音合成及插件扩展，高效实用。",
+    "description": "Pot是一款强大的跨平台翻译工具，集成划词翻译、文字识别、语音合成、生词本管理、海量AI接口与离线词典等功能。灵活的插件系统支持主流PC平台，满足多场景需求。",
+    "category": [
+      "translation-tools",
+      "productivity-tools"
+    ],
+    "tags": [
+      "跨平台",
+      "划词翻译",
+      "OCR识别",
+      "语音合成",
+      "插件系统"
+    ],
+    "logo": "https://img.hackersee.com/file/1779607233107_202605241520432.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779607293305_202605241521032.webp",
+      "https://img.hackersee.com/file/1779607316742_202605241521573.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 25,
+    "slug": "rooms-xyz",
+    "name": "Rooms.xyz",
+    "url": "https://rooms.xyz",
+    "summary": "一个类似Minecraft风格的创意设计小游戏网站，用户可以在小房间中搭建和展示生活片段。",
+    "description": "Rooms.xyz 提供类似Minecraft风格的创意设计小游戏，用户可以在巴掌大的小房间里自由搭建和装饰，展现生活中的温馨片段。网站鼓励用户发挥想象力，创造属于自己的独特空间。",
+    "category": [
+      "games",
+      "creative-tools",
+      "fun-websites"
+    ],
+    "tags": [
+      "创意设计",
+      "小游戏",
+      "房间装饰",
+      "Minecraft风格",
+      "温馨"
+    ],
+    "logo": "https://img.hackersee.com/file/1779605640967_202605241453593.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779605658589_202605241454125.webp",
+      "https://img.hackersee.com/file/1779605670691_202605241454935.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 24,
+    "slug": "wordpress",
+    "name": "WordPress",
+    "url": "https://wordpress.org",
+    "summary": "全球最流行的开源内容管理系统，用于构建博客、网站和在线商店。",
+    "description": "WordPress 是一款免费开源的内容管理系统，最初专注于博客，现已发展成功能强大的网站构建平台。它拥有丰富的主题和插件生态，支持自定义设计、SEO优化、电子商务等功能，适合个人博客、企业网站及复杂应用。",
+    "category": [
+      "blog-frameworks"
+    ],
+    "tags": [
+      "内容管理系统",
+      "博客",
+      "网站构建",
+      "开源",
+      "主题插件"
+    ],
+    "logo": "https://img.hackersee.com/file/1779604599140_202605241436868.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779604615747_202605241436261.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 23,
+    "slug": "vuepress",
+    "name": "VuePress",
+    "url": "https://vuepress.vuejs.org/",
+    "summary": "VuePress 是一个基于 Vue.js 的静态网站生成器，专为编写技术文档而设计。",
+    "description": "VuePress 利用 Vue.js 的组件化特性，让用户能够轻松创建美观、高性能的文档网站。它支持 Markdown 扩展、自定义主题和插件系统，适合个人博客或项目文档。",
+    "category": [
+      "blog-frameworks",
+      "developer"
+    ],
+    "tags": [
+      "静态网站生成器",
+      "Vue.js",
+      "文档",
+      "博客",
+      "Markdown"
+    ],
+    "logo": "https://img.hackersee.com/file/1779604480566_202605241434824.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779604503497_202605241434080.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 22,
+    "slug": "halo",
+    "name": "Halo",
+    "url": "https://www.halo.run/",
+    "summary": "Halo 是一款开源博客建站工具，帮助用户快速搭建个人或团队博客网站。",
+    "description": "Halo 是一个现代化的开源博客系统，支持丰富的主题和插件生态，提供简洁的管理后台和良好的写作体验。它基于 Java 开发，部署简单，适合个人博主和开发者使用。",
+    "category": [
+      "blog-frameworks"
+    ],
+    "tags": [
+      "开源",
+      "博客",
+      "建站",
+      "Java",
+      "主题"
+    ],
+    "logo": "https://img.hackersee.com/file/1779604371533_202605241432403.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779604391381_202605241432778.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 21,
+    "slug": "hugo",
+    "name": "Hugo",
+    "url": "https://gohugo.io/",
+    "summary": "Hugo 是一个用 Go 编写的静态网站生成器，以极快的构建速度和灵活性著称，适合搭建博客、文档站等。",
+    "description": "Hugo 是一个开源的静态网站生成器，使用 Go 语言开发，以其惊人的构建速度和强大的模板系统闻名。它支持 Markdown 内容管理、多语言站点、自定义输出格式，并拥有丰富的主题生态系统。无论是个人博客、企业网站还是技术文档，Hugo 都能高效生成静态页面。",
+    "category": [
+      "blog-frameworks",
+      "developer"
+    ],
+    "tags": [
+      "静态网站生成器",
+      "博客框架",
+      "Go语言",
+      "快速构建",
+      "开源"
+    ],
+    "logo": "https://img.hackersee.com/file/1779604286356_202605241431008.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779604307427_202605241431125.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 20,
+    "slug": "hexo",
+    "name": "Hexo",
+    "url": "https://hexo.io/",
+    "summary": "快速、简洁且高效的静态博客框架，支持 Markdown 渲染与丰富主题插件。",
+    "description": "Hexo 是一个基于 Node.js 的静态博客框架，支持 Markdown 语法编写文章，内置强大的主题系统和插件生态，可轻松部署到 GitHub Pages 等平台。其生成速度快，适合个人博客和技术文档站点。",
+    "category": [
+      "blog-frameworks",
+      "developer"
+    ],
+    "tags": [
+      "静态博客",
+      "Markdown",
+      "Node.js",
+      "主题",
+      "插件"
+    ],
+    "logo": "https://img.hackersee.com/file/1779604147887_202605241429820.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779604177799_202605241429015.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-24"
+  },
+  {
+    "id": 19,
+    "slug": "gemini",
+    "name": "Google Gemini",
+    "url": "https://gemini.google.com/",
+    "summary": "Google 推出的多模态 AI 助手，支持文本、图像、音频等多种输入，提供智能对话与创作功能。",
+    "description": "Gemini 是 Google 开发的多模态 AI 模型，能够理解和生成文本、图像、音频等内容。它集成于 Google 生态，支持实时对话、代码生成、创意写作等任务，并具备强大的推理能力。",
+    "category": [
+      "ai-chat",
+      "ai-tools",
+      "ai-search"
+    ],
+    "tags": [
+      "多模态",
+      "AI助手",
+      "对话",
+      "创作",
+      "Google"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443910573_202605221758674.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443959521_202605221759839.webp"
+    ],
+    "featured": false,
+    "score": 96,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 18,
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com/",
+    "summary": "DeepSeek 是一款由深度求索公司开发的 AI 对话助手，提供免费、强大的智能问答与创作服务。",
+    "description": "DeepSeek 支持多轮对话、文件上传、联网搜索等功能，可处理文本、代码、文档等多种内容。其最新模型在数学、编程等任务上表现优异，且完全免费使用。",
+    "category": [
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI对话",
+      "免费",
+      "智能问答",
+      "代码辅助",
+      "文件处理"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443799906_202605221756050.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443842746_202605221757743.webp"
+    ],
+    "featured": false,
+    "score": 95,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 17,
+    "slug": "grok",
+    "name": "Grok",
+    "url": "https://grok.com/",
+    "summary": "Grok 是 xAI 开发的 AI 聊天助手，提供实时信息、幽默风格和深度对话能力。",
+    "description": "Grok 由 xAI 公司打造，旨在以幽默和直接的方式回答用户问题。它能够访问实时数据，提供最新信息，并支持多轮对话。Grok 特别适合需要快速获取见解或进行有趣互动的场景。",
+    "category": [
+      "ai-tools",
+      "ai-chat",
+      "ai-search"
+    ],
+    "tags": [
+      "AI推理",
+      "低延迟",
+      "开源模型",
+      "LPU架构",
+      "开发者工具",
+      "AI聊天",
+      "实时信息",
+      "深度对话",
+      "xAI"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443687980_202605221754864.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443747979_202605221755285.webp"
+    ],
+    "featured": false,
+    "score": 95,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 16,
+    "slug": "tiangong",
+    "name": "天工AI",
+    "url": "https://www.tiangong.cn/",
+    "summary": "天工AI是昆仑万维推出的多功能AI搜索与创作平台，集成搜索、对话、写作、文档分析等能力。",
+    "description": "天工AI支持AI搜索、智能对话、长文本写作、文档分析、代码生成等功能，覆盖工作学习多种场景。其搜索功能可整合实时信息，对话模型具备深度理解能力，适合知识获取与内容创作。",
+    "category": [
+      "ai-search",
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI搜索",
+      "智能对话",
+      "AI写作",
+      "文档分析",
+      "代码生成"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443572834_202605221752332.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443544486_202605221752990.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 15,
+    "slug": "zhipuqingyan",
+    "name": "智谱清言",
+    "url": "https://chatglm.cn/",
+    "summary": "智谱清言是智谱AI推出的生成式AI助手，基于GLM模型，提供智能问答、多轮对话、内容创作等功能。",
+    "description": "智谱清言是一款由智谱AI开发的生成式AI对话助手，基于GLM系列大语言模型。它支持多轮对话、知识问答、文本创作、代码生成等多种任务，具备较强的中文理解和生成能力。用户可通过网页或移动端使用，适用于学习、工作、生活等场景。",
+    "category": [
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI助手",
+      "对话",
+      "内容生成",
+      "中文模型",
+      "智谱AI"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443414426_202605221750335.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443434945_202605221750309.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 14,
+    "slug": "qianwen",
+    "name": "千问",
+    "url": "https://www.qianwen.com/",
+    "summary": "千问是阿里云推出的AI对话助手，提供智能问答、文本生成、代码辅助等功能，支持多轮对话与多模态交互。",
+    "description": "千问由阿里云开发，基于通义千问大模型，能够理解并回答用户提出的各类问题，涵盖知识问答、创意写作、编程帮助等场景。它支持多轮对话，可处理文本、图片等多种输入形式，适合个人学习、工作辅助及企业应用。",
+    "category": [
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI对话",
+      "智能问答",
+      "文本生成",
+      "代码辅助",
+      "阿里云"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443297062_202605221748492.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443326156_202605221748728.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 13,
+    "slug": "kimi",
+    "name": "Kimi",
+    "url": "https://kimi.moonshot.cn/",
+    "summary": "Kimi 是月之暗面推出的智能助手，支持长文本处理、文件解析与联网搜索，可高效辅助工作与学习。",
+    "description": "Kimi 由月之暗面科技有限公司开发，具备超长上下文能力，能处理百万字级别的文本，支持多种文件格式（如PDF、Word、Excel）的解析与总结。它还能联网搜索实时信息，适用于资料整理、报告撰写、知识问答等场景。",
+    "category": [
+      "ai-chat",
+      "ai-tools",
+      "ai-search"
+    ],
+    "tags": [
+      "智能助手",
+      "长文本",
+      "文件解析",
+      "联网搜索",
+      "知识问答"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443164604_202605221745295.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443221559_202605221746924.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 12,
+    "slug": "claude",
+    "name": "Claude",
+    "url": "https://claude.ai/",
+    "summary": "Anthropic 开发的 AI 助手，擅长对话、写作、分析和编程，注重安全与可控性。",
+    "description": "Claude 是 Anthropic 推出的 AI 对话助手，支持多轮对话、长文本处理（最高 200K tokens）、文件上传与代码执行。其特色在于遵循宪法 AI 原则，提供安全、可靠且富有同理心的交互体验，适用于内容创作、数据分析、编程辅助等场景。",
+    "category": [
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI 助手",
+      "对话",
+      "写作",
+      "编程",
+      "安全"
+    ],
+    "logo": "https://img.hackersee.com/file/1779443058399_202605221744968.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779443109595_202605221744806.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 11,
+    "slug": "framer",
+    "name": "Framer",
+    "url": "https://www.framer.com/",
+    "summary": "Framer 是一个集设计、原型和发布于一体的网站构建工具，无需编码即可创建响应式网站。",
+    "description": "Framer 提供直观的可视化编辑器，支持拖拽式布局、动画和交互设计，并内置 AI 辅助功能，帮助用户快速生成和优化内容。它适合设计师和团队用于快速构建和发布现代网站。",
+    "category": [
+      "design",
+      "prototyping"
+    ],
+    "tags": [
+      "网站构建",
+      "设计工具",
+      "原型设计",
+      "无代码",
+      "AI辅助"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442817603_202605221740149.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442835561_202605221740341.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 10,
+    "slug": "pixso",
+    "name": "Pixso",
+    "url": "https://pixso.cn/",
+    "summary": "Pixso 是一款国产在线原型设计工具，支持多人实时协作，提供 UI 设计、原型交互、设计系统管理等功能。",
+    "description": "Pixso 是新一代的在线协作设计工具，集原型设计、UI 设计、交互设计于一体，支持多人实时编辑和云端存储。它内置丰富的组件库和设计资源，可快速搭建高保真原型，并支持导出设计规范，适合产品经理、设计师和开发者团队使用。",
+    "category": [
+      "design",
+      "prototyping"
+    ],
+    "tags": [
+      "原型设计",
+      "UI设计",
+      "协作设计",
+      "在线工具",
+      "国产软件"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442742487_202605221738971.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442714695_202605221738396.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 9,
+    "slug": "modao",
+    "name": "墨刀",
+    "url": "https://modao.cc/",
+    "summary": "一款国内流行的产品原型设计工具，支持快速创建交互原型和团队协作。",
+    "description": "墨刀是一款面向产品经理和设计师的原型设计工具，提供拖拽式界面和丰富的组件库，支持创建高保真交互原型。它内置团队协作功能，可实时共享和评论，并支持生成演示链接和开发标注。",
+    "category": [
+      "design",
+      "prototyping"
+    ],
+    "tags": [
+      "原型设计",
+      "交互设计",
+      "团队协作",
+      "产品经理",
+      "UI设计"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442619875_202605221736966.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442569602_202605221736554.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 8,
+    "slug": "axure",
+    "name": "Axure RP",
+    "url": "https://www.axure.com/",
+    "summary": "专业的原型设计工具，支持高保真交互原型与复杂逻辑模拟。",
+    "description": "Axure RP 是一款功能强大的原型设计工具，适用于产品经理和设计师创建高保真交互原型。它支持复杂的条件逻辑、动态面板和变量，能够模拟真实应用的行为，并生成 HTML 演示或规格文档。",
+    "category": [
+      "prototyping",
+      "design"
+    ],
+    "tags": [
+      "原型设计",
+      "高保真",
+      "交互设计",
+      "产品经理",
+      "线框图"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442367296_202605221732558.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442387668_202605221732624.webp"
+    ],
+    "featured": false,
+    "score": 90,
+    "metrics": {
+      "popularity": 90,
+      "usability": 90,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 7,
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "summary": "OpenAI 开发的 AI 对话助手，支持多轮对话、内容生成与代码编写。",
+    "description": "ChatGPT 是 OpenAI 推出的先进 AI 对话模型，能够进行自然的多轮对话，回答各类问题，生成文章、代码、创意内容等。它支持多种语言，并不断更新迭代，适用于学习、工作与娱乐场景。",
+    "category": [
+      "ai-chat",
+      "ai-tools"
+    ],
+    "tags": [
+      "AI对话",
+      "内容生成",
+      "代码助手",
+      "OpenAI"
+    ],
+    "logo": "https://img.hackersee.com/file/1779441591487_202605221719372.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779441636064_202605221720229.webp"
+    ],
+    "featured": false,
+    "score": 98,
+    "metrics": {
+      "popularity": 98,
+      "usability": 98,
+      "freshness": 90
+    },
+    "addedAt": "2026-05-22"
+  },
+  {
+    "id": 6,
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "summary": "带引用来源的 AI 搜索与问答工具。",
+    "description": "适合做资料搜集、竞品调研、观点验证和快速了解陌生主题。它的核心价值是把答案、来源和追问串在一起，减少传统搜索里反复打开页面的成本。",
+    "category": [
+      "ai-tools"
+    ],
+    "tags": [
+      "AI 搜索",
+      "研究",
+      "效率"
+    ],
+    "logo": "https://img.hackersee.com/file/1779441770357_202605221722577.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779441832646_202605221723762.webp",
+      "https://img.hackersee.com/file/1779441875413_202605221724355.webp"
+    ],
+    "featured": true,
+    "score": 96,
+    "metrics": {
+      "popularity": 98,
+      "usability": 93,
+      "freshness": 93
+    },
+    "addedAt": "2026-05-01"
+  },
+  {
+    "id": 5,
+    "slug": "figma",
+    "name": "Figma",
+    "url": "https://www.figma.com/",
+    "summary": "团队协作式产品设计平台。",
+    "description": "从线框、视觉稿、原型到设计系统都可以集中管理。适合设计师、产品经理和前端工程师协作推进界面项目。",
+    "category": [
+      "design",
+      "prototyping"
+    ],
+    "tags": [
+      "UI 设计",
+      "协作",
+      "原型"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442048551_202605221727177.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442125201_202605221728173.webp",
+      "https://img.hackersee.com/file/1779442107730_202605221728966.webp"
+    ],
+    "featured": true,
+    "score": 95,
+    "metrics": {
+      "popularity": 93,
+      "usability": 92,
+      "freshness": 93
+    },
+    "addedAt": "2026-04-20"
+  },
+  {
+    "id": 4,
+    "slug": "astro",
+    "name": "Astro",
+    "url": "https://astro.build/",
+    "summary": "内容优先的现代静态站点框架。",
+    "description": "Astro 适合做博客、文档、官网和内容目录类网站。默认输出轻量静态 HTML，也能按需引入交互组件。",
+    "category": [
+      "developer",
+      "blog-frameworks"
+    ],
+    "tags": [
+      "静态站点",
+      "前端框架",
+      "内容"
+    ],
+    "logo": "https://img.hackersee.com/file/1779442236559_202605221730846.webp",
+    "screenshots": [
+      "https://img.hackersee.com/file/1779442262265_202605221730816.webp"
+    ],
+    "featured": true,
+    "score": 94,
+    "metrics": {
+      "popularity": 91,
+      "usability": 95,
+      "freshness": 96
+    },
+    "addedAt": "2026-04-15"
+  }
+]

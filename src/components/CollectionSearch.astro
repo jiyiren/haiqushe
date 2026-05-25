@@ -1,0 +1,225 @@
+---
+export interface SearchOption {
+  value: string;
+  label: string;
+  keywords?: string;
+  href?: string;
+}
+
+interface Props {
+  target: string;
+  placeholder: string;
+  options: SearchOption[];
+  mode?: "filter" | "navigate";
+}
+
+const { target, placeholder, options, mode = "filter" } = Astro.props;
+const listId = `combobox-${target}`;
+---
+
+<div class="collection-search" data-pagefind-ignore data-search-options={JSON.stringify(options)}>
+  <label>
+    <span>搜索</span>
+    <div class="combobox">
+      <input
+        type="search"
+        placeholder={placeholder}
+        data-collection-search={target}
+        data-collection-mode={mode}
+        autocomplete="off"
+        role="combobox"
+        aria-expanded="false"
+        aria-controls={listId}
+        aria-autocomplete="list"
+      />
+      <ul id={listId} class="combobox__list" data-combobox-list={target} role="listbox" hidden></ul>
+    </div>
+  </label>
+  <p class="collection-search__empty" data-search-empty={target} hidden>没有找到匹配内容。</p>
+</div>
+
+<script is:inline>
+  if (!window.__haiqusheCollectionSearch) {
+    window.__haiqusheCollectionSearch = true;
+
+    const normalize = (value) => value.toLowerCase().trim();
+
+    const readOptions = (root) => {
+      if (!(root instanceof HTMLElement)) return [];
+      try {
+        return JSON.parse(root.dataset.searchOptions || "[]");
+      } catch {
+        return [];
+      }
+    };
+
+    const matchOption = (option, query) => {
+      const haystack = normalize([option.label, option.keywords, option.value].filter(Boolean).join(" "));
+      return haystack.includes(query);
+    };
+
+    const filterItems = (target, query) => {
+      const scope = document.querySelector(`[data-search-scope="${target}"]`);
+      const empty = document.querySelector(`[data-search-empty="${target}"]`);
+      const pagination = document.querySelector(`[data-pagination-for="${target}"]`);
+      if (!scope) return 0;
+
+      const items = Array.from(scope.querySelectorAll("[data-search-item]"));
+      let visibleCount = 0;
+
+      for (const item of items) {
+        const text = normalize(item.getAttribute("data-search-text") || item.textContent || "");
+        const matched = !query || text.includes(query);
+        item.hidden = !matched;
+        if (matched) visibleCount += 1;
+      }
+
+      if (empty instanceof HTMLElement) {
+        empty.hidden = !query || visibleCount > 0;
+      }
+
+      if (pagination instanceof HTMLElement) {
+        pagination.hidden = Boolean(query);
+      }
+
+      return visibleCount;
+    };
+
+    const renderSuggestions = (input, query) => {
+      const target = input.dataset.collectionSearch;
+      const list = document.querySelector(`[data-combobox-list="${target}"]`);
+      const root = input.closest(".collection-search");
+      if (!target || !(list instanceof HTMLElement) || !(root instanceof HTMLElement)) return;
+
+      const options = readOptions(root);
+      const matches = query
+        ? options.filter((option) => matchOption(option, query)).slice(0, 8)
+        : [];
+
+      list.innerHTML = "";
+      list.hidden = matches.length === 0;
+      input.setAttribute("aria-expanded", matches.length > 0 ? "true" : "false");
+
+      for (const option of matches) {
+        const item = document.createElement("li");
+        item.className = "combobox__option";
+        item.setAttribute("role", "option");
+        item.dataset.optionValue = option.value;
+        item.dataset.optionLabel = option.label;
+        if (option.href) item.dataset.optionHref = option.href;
+        item.textContent = option.label;
+        list.appendChild(item);
+      }
+    };
+
+    const closeSuggestions = (input) => {
+      const target = input.dataset.collectionSearch;
+      const list = document.querySelector(`[data-combobox-list="${target}"]`);
+      if (list instanceof HTMLElement) {
+        list.hidden = true;
+        list.innerHTML = "";
+      }
+      input.setAttribute("aria-expanded", "false");
+    };
+
+    const filterItemsByValue = (target, value) => {
+      const scope = document.querySelector(`[data-search-scope="${target}"]`);
+      const empty = document.querySelector(`[data-search-empty="${target}"]`);
+      const pagination = document.querySelector(`[data-pagination-for="${target}"]`);
+      if (!scope) return 0;
+
+      const items = Array.from(scope.querySelectorAll("[data-search-item]"));
+      let visibleCount = 0;
+
+      for (const item of items) {
+        const itemValue = item.getAttribute("data-search-value") || "";
+        const matched = !value || itemValue === value;
+        item.hidden = !matched;
+        if (matched) visibleCount += 1;
+      }
+
+      if (empty instanceof HTMLElement) {
+        empty.hidden = !value || visibleCount > 0;
+      }
+
+      if (pagination instanceof HTMLElement) {
+        pagination.hidden = Boolean(value);
+      }
+
+      return visibleCount;
+    };
+
+    const applySelection = (input, option) => {
+      const mode = input.dataset.collectionMode || "filter";
+      const target = input.dataset.collectionSearch || "";
+      input.value = option.label;
+
+      if (mode === "navigate" && option.href) {
+        window.location.href = option.href;
+        return;
+      }
+
+      filterItemsByValue(target, option.value);
+      closeSuggestions(input);
+    };
+
+    document.addEventListener("input", (event) => {
+      const input = event.target;
+      if (!(input instanceof HTMLInputElement)) return;
+      if (!input.dataset.collectionSearch) return;
+
+      const query = normalize(input.value);
+      renderSuggestions(input, query);
+      filterItems(input.dataset.collectionSearch, query);
+    });
+
+    document.addEventListener("click", (event) => {
+      const option = event.target instanceof Element ? event.target.closest(".combobox__option") : null;
+      if (option instanceof HTMLElement) {
+        const list = option.closest("[data-combobox-list]");
+        const target = list instanceof HTMLElement ? list.dataset.comboboxList : "";
+        const input = document.querySelector(`[data-collection-search="${target}"]`);
+        if (input instanceof HTMLInputElement) {
+          applySelection(input, {
+            value: option.dataset.optionValue || "",
+            label: option.dataset.optionLabel || "",
+            href: option.dataset.optionHref,
+          });
+        }
+        return;
+      }
+
+      if (event.target instanceof Element && event.target.closest(".combobox")) return;
+
+      for (const input of document.querySelectorAll("[data-collection-search]")) {
+        if (input instanceof HTMLInputElement) {
+          closeSuggestions(input);
+        }
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const input = event.target;
+      if (!(input instanceof HTMLInputElement) || !input.dataset.collectionSearch) return;
+
+      if (event.key === "Escape") {
+        closeSuggestions(input);
+        return;
+      }
+
+      if (event.key !== "Enter") return;
+
+      const target = input.dataset.collectionSearch;
+      const list = document.querySelector(`[data-combobox-list="${target}"]`);
+      const firstOption = list instanceof HTMLElement ? list.querySelector(".combobox__option") : null;
+      if (firstOption instanceof HTMLElement) {
+        event.preventDefault();
+        applySelection(input, {
+          value: firstOption.dataset.optionValue || "",
+          label: firstOption.dataset.optionLabel || "",
+          href: firstOption.dataset.optionHref,
+        });
+      }
+    });
+  }
+</script>

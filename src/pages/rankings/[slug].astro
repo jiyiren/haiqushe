@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SiteLogo from "../../components/SiteLogo.astro";
+import { allRankings, getRankingWithSites } from "../../lib/content";
+
+export function getStaticPaths() {
+  return allRankings.flatMap((ranking) => {
+    const rankingWithSites = getRankingWithSites(ranking.slug);
+    if (!rankingWithSites) return [];
+
+    return {
+      params: { slug: ranking.slug },
+      props: { ranking: rankingWithSites },
+    };
+  });
+}
+
+const { ranking } = Astro.props;
+---
+
+<BaseLayout title={ranking.title} description={ranking.description}>
+  <section class="ranking-detail-hero">
+    <div>
+      <p class="eyebrow">Ranking</p>
+      <h1>{ranking.title}</h1>
+      <p>{ranking.description}</p>
+    </div>
+    <div class="ranking-detail-hero__meta" aria-label="榜单信息">
+      <strong>{ranking.items.length}</strong>
+      <span>收录网站</span>
+      <div class="tag-row">
+        {ranking.criteria.map((item) => <span>{item}</span>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section ranking-list">
+    {ranking.items.map((item) => item.siteInfo && (
+      <article class="ranking-item">
+        <div class="rank-number">#{item.rank}</div>
+        <SiteLogo name={item.siteInfo.name} logo={item.siteInfo.logo} size={48} />
+        <div class="ranking-item__content">
+          <h2><a href={`/sites/${item.siteInfo.slug}`}>{item.siteInfo.name}</a></h2>
+          <p>{item.siteInfo.summary}</p>
+        </div>
+        <strong>{item.siteInfo.score}</strong>
+      </article>
+    ))}
+  </section>
+</BaseLayout>

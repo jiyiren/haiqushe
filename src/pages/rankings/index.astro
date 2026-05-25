@@ -1,0 +1,45 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SiteLogo from "../../components/SiteLogo.astro";
+import { getRankingsWithSites } from "../../lib/content";
+
+const rankings = getRankingsWithSites();
+---
+
+<BaseLayout title="榜单">
+  <section class="taxonomy-hero">
+    <div>
+      <p class="eyebrow">Rankings</p>
+      <h1>榜单</h1>
+      <p>长期维护的精选网站榜单，按使用场景整理好工具、好资源和好入口，帮你快速从同类选择里找到更值得尝试的一个。</p>
+    </div>
+  </section>
+
+  <section class="section ranking-grid">
+    {rankings.map((ranking) => (
+      <article class="ranking-card">
+        <a class="ranking-card__head" href={`/rankings/${ranking.slug}`}>
+          <div>
+            <h2>{ranking.title}</h2>
+            <small>{ranking.items.length} 个网站</small>
+          </div>
+          <p>{ranking.description}</p>
+        </a>
+        <div class="ranking-card__sites">
+          {ranking.items.slice(0, 5).map((item) => item.siteInfo && (
+            <a href={`/sites/${item.siteInfo.slug}`}>
+              <span>#{item.rank}</span>
+              <SiteLogo name={item.siteInfo.name} logo={item.siteInfo.logo} size={32} />
+              <strong>{item.siteInfo.name}</strong>
+              <small>{item.siteInfo.score}</small>
+            </a>
+          ))}
+        </div>
+        {ranking.items.length > 5 && <a class="ranking-card__more" href={`/rankings/${ranking.slug}`}>查看更多</a>}
+        <div class="tag-row">
+          {ranking.criteria.map((item) => <span>{item}</span>)}
+        </div>
+      </article>
+    ))}
+  </section>
+</BaseLayout>
